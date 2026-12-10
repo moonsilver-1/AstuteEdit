@@ -372,11 +372,11 @@ def make_fig4_conformal_and_lead1(v4, *, save=save_fig):
     ax = axes[2]
     scatter_cfg = [
         ("SubPCA", "RobustZ_SubPCA+OnlineCRC", SLATE_MID, "s", (-0.006, -3.5)),
-        ("Mod-AAKR", "ModAAKR+OnlineCRC", SLATE_MID, "o", (-0.055, 1.7)),
+        ("Mod-AAKR", "ModAAKR+OnlineCRC", SLATE_MID, "o", (-0.055, 2.3)),
         ("GDN", "GDN+OnlineCRC", ROSE_DARK, "v", (0.012, -0.6)),
         ("SAITS", "SAITS+OnlineCRC", ROSE_DARK, "s", (-0.068, 1.5)),
         ("MambaDiff", "MambaDiff+OnlineCRC", BLUE_MID, "D", (-0.025, 1.7)),
-        ("CLAF", "CLAF+OnlineCRC", ROSE_MID, "^", (0.012, 0.8)),
+        ("CLAF", "CLAF+OnlineCRC", ROSE_MID, "^", (0.014, -1.6)),
         ("AstuteEdit", "AstuteEditMamba_v3", BLUE_DARK, "*", (-0.115, 1.4)),
     ]
     ax.axhline(0.0, color=SLATE_MID, linestyle="--", linewidth=0.8, zorder=1)
