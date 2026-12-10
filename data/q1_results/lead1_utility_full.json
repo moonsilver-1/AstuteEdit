@@ -1,0 +1,1545 @@
+{
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "per_seed": {
+    "42": {
+      "real_stream": {
+        "Raw_Attacked": {
+          "n_meters": 84.0,
+          "n_hours": 3672.0,
+          "forecast_h1_rmse_raw_kwh": 530.934753828096,
+          "forecast_h1_rmse_san_kwh": 530.934753828096,
+          "forecast_h1_rmse_red_pct": 0.0,
+          "forecast_h24_rmse_raw_kwh": 1487.4466928683157,
+          "forecast_h24_rmse_san_kwh": 1487.4466928683157,
+          "forecast_h24_rmse_red_pct": 0.0,
+          "clean_feeder_peak_drift_pct": 0.0,
+          "clean_tou_bill_drift_usd": 0.0,
+          "clean_tou_bill_drift_pct": 0.0,
+          "anom_tou_bill_adjustment_usd": 0.0,
+          "anom_tou_bill_adjustment_pct": 0.0,
+          "anom_feeder_peak_raw_kwh": 23434.69921875,
+          "anom_feeder_peak_san_kwh": 23434.69921875,
+          "anom_feeder_peak_delta_pct": 0.0
+        },
+        "ConformalLevMamba_v3": {
+          "n_meters": 84.0,
+          "n_hours": 3672.0,
+          "forecast_h1_rmse_raw_kwh": 530.934753828096,
+          "forecast_h1_rmse_san_kwh": 762.8355949962913,
+          "forecast_h1_rmse_red_pct": -43.6778416737962,
+          "forecast_h24_rmse_raw_kwh": 1487.4466928683157,
+          "forecast_h24_rmse_san_kwh": 1500.4234206971435,
+          "forecast_h24_rmse_red_pct": -0.8724163286688331,
+          "clean_feeder_peak_drift_pct": 1.6811299232666561,
+          "clean_tou_bill_drift_usd": 10883.42158203153,
+          "clean_tou_bill_drift_pct": 0.29817210611028266,
+          "anom_tou_bill_adjustment_usd": 11542.493320312351,
+          "anom_tou_bill_adjustment_pct": 0.19370054112260918,
+          "anom_feeder_peak_raw_kwh": 23434.69921875,
+          "anom_feeder_peak_san_kwh": 23434.69921875,
+          "anom_feeder_peak_delta_pct": 0.0
+        },
+        "AstuteEditMamba_v3": {
+          "n_meters": 84.0,
+          "n_hours": 3672.0,
+          "forecast_h1_rmse_raw_kwh": 530.934753828096,
+          "forecast_h1_rmse_san_kwh": 634.0430899676495,
+          "forecast_h1_rmse_red_pct": -19.42015198593264,
+          "forecast_h24_rmse_raw_kwh": 1487.4466928683157,
+          "forecast_h24_rmse_san_kwh": 1485.8525591408463,
+          "forecast_h24_rmse_red_pct": 0.10717249465897513,
+          "clean_feeder_peak_drift_pct": 0.0,
+          "clean_tou_bill_drift_usd": 7395.273750000168,
+          "clean_tou_bill_drift_pct": 0.2026076388458743,
+          "anom_tou_bill_adjustment_usd": 12945.03689453192,
+          "anom_tou_bill_adjustment_pct": 0.2172373491358554,
+          "anom_feeder_peak_raw_kwh": 23434.69921875,
+          "anom_feeder_peak_san_kwh": 23434.69921875,
+          "anom_feeder_peak_delta_pct": 0.0
+        },
+        "RobustZ_SubPCA": {
+          "n_meters": 84.0,
+          "n_hours": 3672.0,
+          "forecast_h1_rmse_raw_kwh": 530.934753828096,
+          "forecast_h1_rmse_san_kwh": 616.3688341289034,
+          "forecast_h1_rmse_red_pct": -16.091257858864694,
+          "forecast_h24_rmse_raw_kwh": 1487.4466928683157,
+          "forecast_h24_rmse_san_kwh": 1475.3517626654602,
+          "forecast_h24_rmse_red_pct": 0.8131336915027357,
+          "clean_feeder_peak_drift_pct": 0.13080502976012318,
+          "clean_tou_bill_drift_usd": 23133.120058593806,
+          "clean_tou_bill_drift_pct": 0.6337759753937057,
+          "anom_tou_bill_adjustment_usd": 38620.586015624925,
+          "anom_tou_bill_adjustment_pct": 0.6481119981706329,
+          "anom_feeder_peak_raw_kwh": 23434.69921875,
+          "anom_feeder_peak_san_kwh": 23434.69921875,
+          "anom_feeder_peak_delta_pct": 0.0
+        },
+        "ModernTCN": {
+          "n_meters": 84.0,
+          "n_hours": 3672.0,
+          "forecast_h1_rmse_raw_kwh": 530.934753828096,
+          "forecast_h1_rmse_san_kwh": 633.6184276388839,
+          "forecast_h1_rmse_red_pct": -19.340168084765168,
+          "forecast_h24_rmse_raw_kwh": 1487.4466928683157,
+          "forecast_h24_rmse_san_kwh": 1447.876426148846,
+          "forecast_h24_rmse_red_pct": 2.6602813337239373,
+          "clean_feeder_peak_drift_pct": 0.9542731539497035,
+          "clean_tou_bill_drift_usd": 16703.14548828127,
+          "clean_tou_bill_drift_pct": 0.4576145499251747,
+          "anom_tou_bill_adjustment_usd": 2810.2987304683775,
+          "anom_tou_bill_adjustment_pct": 0.04716107427586325,
+          "anom_feeder_peak_raw_kwh": 23434.69921875,
+          "anom_feeder_peak_san_kwh": 23408.11328125,
+          "anom_feeder_peak_delta_pct": -0.11344689023671663
+        },
+        "GDN": {
+          "n_meters": 84.0,
+          "n_hours": 3672.0,
+          "forecast_h1_rmse_raw_kwh": 530.934753828096,
+          "forecast_h1_rmse_san_kwh": 9101.493696808417,
+          "forecast_h1_rmse_red_pct": -1614.2395805107278,
+          "forecast_h24_rmse_raw_kwh": 1487.4466928683157,
+          "forecast_h24_rmse_san_kwh": 2098.673687512744,
+          "forecast_h24_rmse_red_pct": -41.09236301206664,
+          "clean_feeder_peak_drift_pct": 83.71188790477288,
+          "clean_tou_bill_drift_usd": 1262070.3145507816,
+          "clean_tou_bill_drift_pct": 34.57682502809283,
+          "anom_tou_bill_adjustment_usd": 2539011.9622656256,
+          "anom_tou_bill_adjustment_pct": 42.60847092214913,
+          "anom_feeder_peak_raw_kwh": 23434.69921875,
+          "anom_feeder_peak_san_kwh": 46858.93359375,
+          "anom_feeder_peak_delta_pct": 99.95534466368731
+        },
+        "TranAD": {
+          "n_meters": 84.0,
+          "n_hours": 3672.0,
+          "forecast_h1_rmse_raw_kwh": 530.934753828096,
+          "forecast_h1_rmse_san_kwh": 835.6187467868176,
+          "forecast_h1_rmse_red_pct": -57.386334339938706,
+          "forecast_h24_rmse_raw_kwh": 1487.4466928683157,
+          "forecast_h24_rmse_san_kwh": 1421.678930555794,
+          "forecast_h24_rmse_red_pct": 4.421520625098737,
+          "clean_feeder_peak_drift_pct": 0.023845697558388567,
+          "clean_tou_bill_drift_usd": 76579.87001953181,
+          "clean_tou_bill_drift_pct": 2.0980516979213846,
+          "anom_tou_bill_adjustment_usd": 119677.88656250015,
+          "anom_tou_bill_adjustment_pct": 2.0083764178378747,
+          "anom_feeder_peak_raw_kwh": 23434.69921875,
+          "anom_feeder_peak_san_kwh": 23513.6953125,
+          "anom_feeder_peak_delta_pct": 0.3370902822887335
+        },
+        "AnomalyTransformer": {
+          "n_meters": 84.0,
+          "n_hours": 3672.0,
+          "forecast_h1_rmse_raw_kwh": 530.934753828096,
+          "forecast_h1_rmse_san_kwh": 731.7434769571959,
+          "forecast_h1_rmse_red_pct": -37.82173264817338,
+          "forecast_h24_rmse_raw_kwh": 1487.4466928683157,
+          "forecast_h24_rmse_san_kwh": 1431.7674127113555,
+          "forecast_h24_rmse_red_pct": 3.743279031370942,
+          "clean_feeder_peak_drift_pct": 0.05159971484107733,
+          "clean_tou_bill_drift_usd": 41638.28275390621,
+          "clean_tou_bill_drift_pct": 1.140760225997805,
+          "anom_tou_bill_adjustment_usd": 54388.13220703229,
+          "anom_tou_bill_adjustment_pct": 0.912715333402946,
+          "anom_feeder_peak_raw_kwh": 23434.69921875,
+          "anom_feeder_peak_san_kwh": 23443.7421875,
+          "anom_feeder_peak_delta_pct": 0.03858794459271216
+        },
+        "SAITS": {
+          "n_meters": 84.0,
+          "n_hours": 3672.0,
+          "forecast_h1_rmse_raw_kwh": 530.934753828096,
+          "forecast_h1_rmse_san_kwh": 695.3490254891001,
+          "forecast_h1_rmse_red_pct": -30.96694470941293,
+          "forecast_h24_rmse_raw_kwh": 1487.4466928683157,
+          "forecast_h24_rmse_san_kwh": 1429.2810876382653,
+          "forecast_h24_rmse_red_pct": 3.9104329256927453,
+          "clean_feeder_peak_drift_pct": 1.621705323576716,
+          "clean_tou_bill_drift_usd": 65637.04945312534,
+          "clean_tou_bill_drift_pct": 1.7982522432664925,
+          "anom_tou_bill_adjustment_usd": 115865.7705078125,
+          "anom_tou_bill_adjustment_pct": 1.9444033296909888,
+          "anom_feeder_peak_raw_kwh": 23434.69921875,
+          "anom_feeder_peak_san_kwh": 23180.798828125,
+          "anom_feeder_peak_delta_pct": -1.0834378041509294
+        },
+        "NaiveOnlineTTA": {
+          "n_meters": 84.0,
+          "n_hours": 3672.0,
+          "forecast_h1_rmse_raw_kwh": 530.934753828096,
+          "forecast_h1_rmse_san_kwh": 625.9284042803608,
+          "forecast_h1_rmse_red_pct": -17.89177479291958,
+          "forecast_h24_rmse_raw_kwh": 1487.4466928683157,
+          "forecast_h24_rmse_san_kwh": 1434.0809019675044,
+          "forecast_h24_rmse_red_pct": 3.5877447680429824,
+          "clean_feeder_peak_drift_pct": 0.7954007816969264,
+          "clean_tou_bill_drift_usd": 23486.487734375056,
+          "clean_tou_bill_drift_pct": 0.6434571573018794,
+          "anom_tou_bill_adjustment_usd": 5088.504687500186,
+          "anom_tou_bill_adjustment_pct": 0.08539282494010114,
+          "anom_feeder_peak_raw_kwh": 23434.69921875,
+          "anom_feeder_peak_san_kwh": 23416.8359375,
+          "anom_feeder_peak_delta_pct": -0.07622577564685647
+        }
+      },
+      "counterfactual_feeder": {
+        "Raw_Attacked": {
+          "cf_feeder_h1_rmse_kwh": 1461.748611633503,
+          "cf_tou_bill_mae_usd": 2254.804095377603,
+          "cf_tou_bill_mape_pct": 1.2597019657283985,
+          "cf_feeder_peak_mape_pct": 2.0562855787443035
+        },
+        "ConformalLevMamba_v3": {
+          "cf_feeder_h1_rmse_kwh": 1507.676253741228,
+          "cf_tou_bill_mae_usd": 1850.1729594726544,
+          "cf_tou_bill_mape_pct": 1.0367075736582125,
+          "cf_feeder_peak_mape_pct": 1.655200311428218
+        },
+        "AstuteEditMamba_v3": {
+          "cf_feeder_h1_rmse_kwh": 1561.048480989448,
+          "cf_tou_bill_mae_usd": 1879.4975994466163,
+          "cf_tou_bill_mape_pct": 1.0530010356727681,
+          "cf_feeder_peak_mape_pct": 1.884929740515145
+        },
+        "RobustZ_SubPCA": {
+          "cf_feeder_h1_rmse_kwh": 704.7032303354194,
+          "cf_tou_bill_mae_usd": 1302.1790434570307,
+          "cf_tou_bill_mape_pct": 0.7379116107983376,
+          "cf_feeder_peak_mape_pct": 0.6510158221681087
+        },
+        "ModernTCN": {
+          "cf_feeder_h1_rmse_kwh": 761.498718411228,
+          "cf_tou_bill_mae_usd": 1560.6172747395826,
+          "cf_tou_bill_mape_pct": 0.8814286674792773,
+          "cf_feeder_peak_mape_pct": 0.9704586820778013
+        },
+        "GDN": {
+          "cf_feeder_h1_rmse_kwh": 9548.390661264864,
+          "cf_tou_bill_mae_usd": 69666.55891129558,
+          "cf_tou_bill_mape_pct": 39.77528724412151,
+          "cf_feeder_peak_mape_pct": 43.17801776083305
+        },
+        "TranAD": {
+          "cf_feeder_h1_rmse_kwh": 884.4177950238342,
+          "cf_tou_bill_mae_usd": 3725.8853282877594,
+          "cf_tou_bill_mape_pct": 2.0809979396584373,
+          "cf_feeder_peak_mape_pct": 3.488060448195903
+        },
+        "AnomalyTransformer": {
+          "cf_feeder_h1_rmse_kwh": 846.5898028017484,
+          "cf_tou_bill_mae_usd": 2072.075427408853,
+          "cf_tou_bill_mape_pct": 1.1511164631040787,
+          "cf_feeder_peak_mape_pct": 2.566673415297494
+        },
+        "SAITS": {
+          "cf_feeder_h1_rmse_kwh": 765.3213300853122,
+          "cf_tou_bill_mae_usd": 3277.8490654296916,
+          "cf_tou_bill_mape_pct": 1.815524957420956,
+          "cf_feeder_peak_mape_pct": 2.864781580937143
+        },
+        "NaiveOnlineTTA": {
+          "cf_feeder_h1_rmse_kwh": 764.6513850568808,
+          "cf_tou_bill_mae_usd": 1545.3494145507823,
+          "cf_tou_bill_mape_pct": 0.8701256874450439,
+          "cf_feeder_peak_mape_pct": 0.953684386135777
+        }
+      }
+    },
+    "43": {
+      "real_stream": {
+        "Raw_Attacked": {
+          "n_meters": 84.0,
+          "n_hours": 3672.0,
+          "forecast_h1_rmse_raw_kwh": 530.934753828096,
+          "forecast_h1_rmse_san_kwh": 530.934753828096,
+          "forecast_h1_rmse_red_pct": 0.0,
+          "forecast_h24_rmse_raw_kwh": 1487.4466928683157,
+          "forecast_h24_rmse_san_kwh": 1487.4466928683157,
+          "forecast_h24_rmse_red_pct": 0.0,
+          "clean_feeder_peak_drift_pct": 0.0,
+          "clean_tou_bill_drift_usd": 0.0,
+          "clean_tou_bill_drift_pct": 0.0,
+          "anom_tou_bill_adjustment_usd": 0.0,
+          "anom_tou_bill_adjustment_pct": 0.0,
+          "anom_feeder_peak_raw_kwh": 23434.69921875,
+          "anom_feeder_peak_san_kwh": 23434.69921875,
+          "anom_feeder_peak_delta_pct": 0.0
+        },
+        "ConformalLevMamba_v3": {
+          "n_meters": 84.0,
+          "n_hours": 3672.0,
+          "forecast_h1_rmse_raw_kwh": 530.934753828096,
+          "forecast_h1_rmse_san_kwh": 642.0112484676793,
+          "forecast_h1_rmse_red_pct": -20.920931213997573,
+          "forecast_h24_rmse_raw_kwh": 1487.4466928683157,
+          "forecast_h24_rmse_san_kwh": 1491.0240137725316,
+          "forecast_h24_rmse_red_pct": -0.24050078038881148,
+          "clean_feeder_peak_drift_pct": 2.039697644470544,
+          "clean_tou_bill_drift_usd": 9721.186757812276,
+          "clean_tou_bill_drift_pct": 0.2663304648837483,
+          "anom_tou_bill_adjustment_usd": 15417.142246093601,
+          "anom_tou_bill_adjustment_pct": 0.2587230256722172,
+          "anom_feeder_peak_raw_kwh": 23434.69921875,
+          "anom_feeder_peak_san_kwh": 23434.69921875,
+          "anom_feeder_peak_delta_pct": 0.0
+        },
+        "AstuteEditMamba_v3": {
+          "n_meters": 84.0,
+          "n_hours": 3672.0,
+          "forecast_h1_rmse_raw_kwh": 530.934753828096,
+          "forecast_h1_rmse_san_kwh": 647.1464111320199,
+          "forecast_h1_rmse_red_pct": -21.888124005073237,
+          "forecast_h24_rmse_raw_kwh": 1487.4466928683157,
+          "forecast_h24_rmse_san_kwh": 1487.5860751619866,
+          "forecast_h24_rmse_red_pct": -0.009370574040682296,
+          "clean_feeder_peak_drift_pct": 1.6811299232666561,
+          "clean_tou_bill_drift_usd": 6408.941621094011,
+          "clean_tou_bill_drift_pct": 0.17558518768164302,
+          "anom_tou_bill_adjustment_usd": 14175.329941406846,
+          "anom_tou_bill_adjustment_pct": 0.23788353209700852,
+          "anom_feeder_peak_raw_kwh": 23434.69921875,
+          "anom_feeder_peak_san_kwh": 23434.69921875,
+          "anom_feeder_peak_delta_pct": 0.0
+        },
+        "ModernTCN": {
+          "n_meters": 84.0,
+          "n_hours": 3672.0,
+          "forecast_h1_rmse_raw_kwh": 530.934753828096,
+          "forecast_h1_rmse_san_kwh": 601.9074317029582,
+          "forecast_h1_rmse_red_pct": -13.367495226700024,
+          "forecast_h24_rmse_raw_kwh": 1487.4466928683157,
+          "forecast_h24_rmse_san_kwh": 1463.8710547370804,
+          "forecast_h24_rmse_red_pct": 1.5849736494269444,
+          "clean_feeder_peak_drift_pct": 1.6199572987211217,
+          "clean_tou_bill_drift_usd": 3039.7729296875186,
+          "clean_tou_bill_drift_pct": 0.0832803810557493,
+          "anom_tou_bill_adjustment_usd": 11966.75705078058,
+          "anom_tou_bill_adjustment_pct": 0.20082032987966852,
+          "anom_feeder_peak_raw_kwh": 23434.69921875,
+          "anom_feeder_peak_san_kwh": 23517.541015625,
+          "anom_feeder_peak_delta_pct": 0.35350057665224327
+        },
+        "GDN": {
+          "n_meters": 84.0,
+          "n_hours": 3672.0,
+          "forecast_h1_rmse_raw_kwh": 530.934753828096,
+          "forecast_h1_rmse_san_kwh": 1460.2975257134701,
+          "forecast_h1_rmse_red_pct": -175.0427458712337,
+          "forecast_h24_rmse_raw_kwh": 1487.4466928683157,
+          "forecast_h24_rmse_san_kwh": 1533.591361600173,
+          "forecast_h24_rmse_red_pct": -3.102273779161412,
+          "clean_feeder_peak_drift_pct": 7.439379405002022,
+          "clean_tou_bill_drift_usd": 166459.0144531252,
+          "clean_tou_bill_drift_pct": 4.560462401132641,
+          "anom_tou_bill_adjustment_usd": 404637.4207421867,
+          "anom_tou_bill_adjustment_pct": 6.790429518229728,
+          "anom_feeder_peak_raw_kwh": 23434.69921875,
+          "anom_feeder_peak_san_kwh": 27349.958984375,
+          "anom_feeder_peak_delta_pct": 16.707104832360802
+        },
+        "TranAD": {
+          "n_meters": 84.0,
+          "n_hours": 3672.0,
+          "forecast_h1_rmse_raw_kwh": 530.934753828096,
+          "forecast_h1_rmse_san_kwh": 658.1201932940617,
+          "forecast_h1_rmse_red_pct": -23.95500361371057,
+          "forecast_h24_rmse_raw_kwh": 1487.4466928683157,
+          "forecast_h24_rmse_san_kwh": 1422.1469598392862,
+          "forecast_h24_rmse_red_pct": 4.390055343973967,
+          "clean_feeder_peak_drift_pct": 1.551503985744033,
+          "clean_tou_bill_drift_usd": 2045.2270117187873,
+          "clean_tou_bill_drift_pct": 0.056032897463482986,
+          "anom_tou_bill_adjustment_usd": 13033.733398436569,
+          "anom_tou_bill_adjustment_pct": 0.21872581097206714,
+          "anom_feeder_peak_raw_kwh": 23434.69921875,
+          "anom_feeder_peak_san_kwh": 23341.029296875,
+          "anom_feeder_peak_delta_pct": -0.39970609821206965
+        },
+        "AnomalyTransformer": {
+          "n_meters": 84.0,
+          "n_hours": 3672.0,
+          "forecast_h1_rmse_raw_kwh": 530.934753828096,
+          "forecast_h1_rmse_san_kwh": 951.7059489936498,
+          "forecast_h1_rmse_red_pct": -79.25101759335755,
+          "forecast_h24_rmse_raw_kwh": 1487.4466928683157,
+          "forecast_h24_rmse_san_kwh": 1424.428940466921,
+          "forecast_h24_rmse_red_pct": 4.236639383686052,
+          "clean_feeder_peak_drift_pct": 0.3489535844981198,
+          "clean_tou_bill_drift_usd": 95243.20501953084,
+          "clean_tou_bill_drift_pct": 2.609369380696722,
+          "anom_tou_bill_adjustment_usd": 124251.01019531302,
+          "anom_tou_bill_adjustment_pct": 2.0851203671488605,
+          "anom_feeder_peak_raw_kwh": 23434.69921875,
+          "anom_feeder_peak_san_kwh": 23394.25,
+          "anom_feeder_peak_delta_pct": -0.17260395950649438
+        },
+        "SAITS": {
+          "n_meters": 84.0,
+          "n_hours": 3672.0,
+          "forecast_h1_rmse_raw_kwh": 530.934753828096,
+          "forecast_h1_rmse_san_kwh": 738.2467265876537,
+          "forecast_h1_rmse_red_pct": -39.04660059730813,
+          "forecast_h24_rmse_raw_kwh": 1487.4466928683157,
+          "forecast_h24_rmse_san_kwh": 1442.6564893791444,
+          "forecast_h24_rmse_red_pct": 3.011214028974724,
+          "clean_feeder_peak_drift_pct": 2.728188566367309,
+          "clean_tou_bill_drift_usd": 70111.65382812545,
+          "clean_tou_bill_drift_pct": 1.9208425702558312,
+          "anom_tou_bill_adjustment_usd": 111958.84970703162,
+          "anom_tou_bill_adjustment_pct": 1.878839274141338,
+          "anom_feeder_peak_raw_kwh": 23434.69921875,
+          "anom_feeder_peak_san_kwh": 23064.376953125,
+          "anom_feeder_peak_delta_pct": -1.58023050421192
+        },
+        "NaiveOnlineTTA": {
+          "n_meters": 84.0,
+          "n_hours": 3672.0,
+          "forecast_h1_rmse_raw_kwh": 530.934753828096,
+          "forecast_h1_rmse_san_kwh": 551.2811920987168,
+          "forecast_h1_rmse_red_pct": -3.8321918322206043,
+          "forecast_h24_rmse_raw_kwh": 1487.4466928683157,
+          "forecast_h24_rmse_san_kwh": 1453.655521386828,
+          "forecast_h24_rmse_red_pct": 2.271756806042343,
+          "clean_feeder_peak_drift_pct": 1.6811299232666561,
+          "clean_tou_bill_drift_usd": 721.3897070307285,
+          "clean_tou_bill_drift_pct": 0.019763847853395498,
+          "anom_tou_bill_adjustment_usd": 22258.486796874553,
+          "anom_tou_bill_adjustment_pct": 0.3735311615504907,
+          "anom_feeder_peak_raw_kwh": 23434.69921875,
+          "anom_feeder_peak_san_kwh": 23434.69921875,
+          "anom_feeder_peak_delta_pct": 0.0
+        }
+      },
+      "counterfactual_feeder": {
+        "Raw_Attacked": {
+          "cf_feeder_h1_rmse_kwh": 1378.5715969217927,
+          "cf_tou_bill_mae_usd": 2155.9292187499973,
+          "cf_tou_bill_mape_pct": 1.2545776998091869,
+          "cf_feeder_peak_mape_pct": 1.3783451607996342
+        },
+        "ConformalLevMamba_v3": {
+          "cf_feeder_h1_rmse_kwh": 1375.931254283363,
+          "cf_tou_bill_mae_usd": 1700.500347981774,
+          "cf_tou_bill_mape_pct": 0.9820525354216317,
+          "cf_feeder_peak_mape_pct": 1.0899677767279443
+        },
+        "AstuteEditMamba_v3": {
+          "cf_feeder_h1_rmse_kwh": 1428.618230789021,
+          "cf_tou_bill_mae_usd": 1654.313174641928,
+          "cf_tou_bill_mape_pct": 0.9552245631572308,
+          "cf_feeder_peak_mape_pct": 1.1899671427710283
+        },
+        "ModernTCN": {
+          "cf_feeder_h1_rmse_kwh": 895.8709143046254,
+          "cf_tou_bill_mae_usd": 1659.9885996093742,
+          "cf_tou_bill_mape_pct": 0.9608683890602155,
+          "cf_feeder_peak_mape_pct": 1.0936350868511429
+        },
+        "GDN": {
+          "cf_feeder_h1_rmse_kwh": 2102.112429437212,
+          "cf_tou_bill_mae_usd": 11398.562153157549,
+          "cf_tou_bill_mape_pct": 6.482239130392435,
+          "cf_feeder_peak_mape_pct": 14.011252775950917
+        },
+        "TranAD": {
+          "cf_feeder_h1_rmse_kwh": 849.9933832569743,
+          "cf_tou_bill_mae_usd": 2217.629809570312,
+          "cf_tou_bill_mape_pct": 1.2829802872419687,
+          "cf_feeder_peak_mape_pct": 1.6959697327504302
+        },
+        "AnomalyTransformer": {
+          "cf_feeder_h1_rmse_kwh": 958.1550031011521,
+          "cf_tou_bill_mae_usd": 4170.251114908855,
+          "cf_tou_bill_mape_pct": 2.3035016817414244,
+          "cf_feeder_peak_mape_pct": 3.8270450801082325
+        },
+        "SAITS": {
+          "cf_feeder_h1_rmse_kwh": 819.556712971281,
+          "cf_tou_bill_mae_usd": 3443.4617820638045,
+          "cf_tou_bill_mape_pct": 1.9055284011643039,
+          "cf_feeder_peak_mape_pct": 2.801317988973474
+        },
+        "NaiveOnlineTTA": {
+          "cf_feeder_h1_rmse_kwh": 894.2884515526404,
+          "cf_tou_bill_mae_usd": 1600.2115885416656,
+          "cf_tou_bill_mape_pct": 0.9272092010545178,
+          "cf_feeder_peak_mape_pct": 1.0692875370629138
+        }
+      }
+    },
+    "44": {
+      "real_stream": {
+        "Raw_Attacked": {
+          "n_meters": 84.0,
+          "n_hours": 3672.0,
+          "forecast_h1_rmse_raw_kwh": 530.934753828096,
+          "forecast_h1_rmse_san_kwh": 530.934753828096,
+          "forecast_h1_rmse_red_pct": 0.0,
+          "forecast_h24_rmse_raw_kwh": 1487.4466928683157,
+          "forecast_h24_rmse_san_kwh": 1487.4466928683157,
+          "forecast_h24_rmse_red_pct": 0.0,
+          "clean_feeder_peak_drift_pct": 0.0,
+          "clean_tou_bill_drift_usd": 0.0,
+          "clean_tou_bill_drift_pct": 0.0,
+          "anom_tou_bill_adjustment_usd": 0.0,
+          "anom_tou_bill_adjustment_pct": 0.0,
+          "anom_feeder_peak_raw_kwh": 23434.69921875,
+          "anom_feeder_peak_san_kwh": 23434.69921875,
+          "anom_feeder_peak_delta_pct": 0.0
+        },
+        "ConformalLevMamba_v3": {
+          "n_meters": 84.0,
+          "n_hours": 3672.0,
+          "forecast_h1_rmse_raw_kwh": 530.934753828096,
+          "forecast_h1_rmse_san_kwh": 587.3925111123259,
+          "forecast_h1_rmse_red_pct": -10.633652605553419,
+          "forecast_h24_rmse_raw_kwh": 1487.4466928683157,
+          "forecast_h24_rmse_san_kwh": 1482.5216749131494,
+          "forecast_h24_rmse_red_pct": 0.3311055097826206,
+          "clean_feeder_peak_drift_pct": 2.039697644470544,
+          "clean_tou_bill_drift_usd": 5394.8521484378725,
+          "clean_tou_bill_drift_pct": 0.14780227110829597,
+          "anom_tou_bill_adjustment_usd": 11016.682148437947,
+          "anom_tou_bill_adjustment_pct": 0.18487663231071053,
+          "anom_feeder_peak_raw_kwh": 23434.69921875,
+          "anom_feeder_peak_san_kwh": 23434.69921875,
+          "anom_feeder_peak_delta_pct": 0.0
+        },
+        "AstuteEditMamba_v3": {
+          "n_meters": 84.0,
+          "n_hours": 3672.0,
+          "forecast_h1_rmse_raw_kwh": 530.934753828096,
+          "forecast_h1_rmse_san_kwh": 612.3234952658124,
+          "forecast_h1_rmse_red_pct": -15.329330176805156,
+          "forecast_h24_rmse_raw_kwh": 1487.4466928683157,
+          "forecast_h24_rmse_san_kwh": 1485.5066737988143,
+          "forecast_h24_rmse_red_pct": 0.13042612409594315,
+          "clean_feeder_peak_drift_pct": 0.0,
+          "clean_tou_bill_drift_usd": 6407.694472656585,
+          "clean_tou_bill_drift_pct": 0.17555101966991835,
+          "anom_tou_bill_adjustment_usd": 12240.384941406548,
+          "anom_tou_bill_adjustment_pct": 0.20541222081775692,
+          "anom_feeder_peak_raw_kwh": 23434.69921875,
+          "anom_feeder_peak_san_kwh": 23434.69921875,
+          "anom_feeder_peak_delta_pct": 0.0
+        },
+        "ModernTCN": {
+          "n_meters": 84.0,
+          "n_hours": 3672.0,
+          "forecast_h1_rmse_raw_kwh": 530.934753828096,
+          "forecast_h1_rmse_san_kwh": 697.3352997370907,
+          "forecast_h1_rmse_red_pct": -31.341053624617558,
+          "forecast_h24_rmse_raw_kwh": 1487.4466928683157,
+          "forecast_h24_rmse_san_kwh": 1457.392130188585,
+          "forecast_h24_rmse_red_pct": 2.02054721179789,
+          "clean_feeder_peak_drift_pct": 1.5738242842539076,
+          "clean_tou_bill_drift_usd": 18382.849707031623,
+          "clean_tou_bill_drift_pct": 0.503633252846139,
+          "anom_tou_bill_adjustment_usd": 3536.340976562351,
+          "anom_tou_bill_adjustment_pct": 0.05934516414653182,
+          "anom_feeder_peak_raw_kwh": 23434.69921875,
+          "anom_feeder_peak_san_kwh": 23448.392578125,
+          "anom_feeder_peak_delta_pct": 0.058431982621923326
+        },
+        "GDN": {
+          "n_meters": 84.0,
+          "n_hours": 3672.0,
+          "forecast_h1_rmse_raw_kwh": 530.934753828096,
+          "forecast_h1_rmse_san_kwh": 1795.958104822022,
+          "forecast_h1_rmse_red_pct": -238.26342914510184,
+          "forecast_h24_rmse_raw_kwh": 1487.4466928683157,
+          "forecast_h24_rmse_san_kwh": 1645.2908156738865,
+          "forecast_h24_rmse_red_pct": -10.611749890760274,
+          "clean_feeder_peak_drift_pct": 15.274793629999536,
+          "clean_tou_bill_drift_usd": 146770.4081445313,
+          "clean_tou_bill_drift_pct": 4.021055454046997,
+          "anom_tou_bill_adjustment_usd": 417915.79367187433,
+          "anom_tou_bill_adjustment_pct": 7.013260751511195,
+          "anom_feeder_peak_raw_kwh": 23434.69921875,
+          "anom_feeder_peak_san_kwh": 47497.5546875,
+          "anom_feeder_peak_delta_pct": 102.68045364754421
+        },
+        "TranAD": {
+          "n_meters": 84.0,
+          "n_hours": 3672.0,
+          "forecast_h1_rmse_raw_kwh": 530.934753828096,
+          "forecast_h1_rmse_san_kwh": 658.6609352853251,
+          "forecast_h1_rmse_red_pct": -24.056850778049434,
+          "forecast_h24_rmse_raw_kwh": 1487.4466928683157,
+          "forecast_h24_rmse_san_kwh": 1425.8736557634425,
+          "forecast_h24_rmse_red_pct": 4.13951218555194,
+          "clean_feeder_peak_drift_pct": 1.5378660937102933,
+          "clean_tou_bill_drift_usd": 40358.6165234372,
+          "clean_tou_bill_drift_pct": 1.1057013272699356,
+          "anom_tou_bill_adjustment_usd": 65796.14333984442,
+          "anom_tou_bill_adjustment_pct": 1.104159059488521,
+          "anom_feeder_peak_raw_kwh": 23434.69921875,
+          "anom_feeder_peak_san_kwh": 23359.44921875,
+          "anom_feeder_peak_delta_pct": -0.3211050387187936
+        },
+        "AnomalyTransformer": {
+          "n_meters": 84.0,
+          "n_hours": 3672.0,
+          "forecast_h1_rmse_raw_kwh": 530.934753828096,
+          "forecast_h1_rmse_san_kwh": 1058.802562595014,
+          "forecast_h1_rmse_red_pct": -99.42234991417214,
+          "forecast_h24_rmse_raw_kwh": 1487.4466928683157,
+          "forecast_h24_rmse_san_kwh": 1450.240591555786,
+          "forecast_h24_rmse_red_pct": 2.501340148249839,
+          "clean_feeder_peak_drift_pct": 1.2556260427339305,
+          "clean_tou_bill_drift_usd": 80413.9188867188,
+          "clean_tou_bill_drift_pct": 2.2030927842233536,
+          "anom_tou_bill_adjustment_usd": 86032.60523437522,
+          "anom_tou_bill_adjustment_pct": 1.4437575769491837,
+          "anom_feeder_peak_raw_kwh": 23434.69921875,
+          "anom_feeder_peak_san_kwh": 23468.953125,
+          "anom_feeder_peak_delta_pct": 0.14616746701230796
+        },
+        "SAITS": {
+          "n_meters": 84.0,
+          "n_hours": 3672.0,
+          "forecast_h1_rmse_raw_kwh": 530.934753828096,
+          "forecast_h1_rmse_san_kwh": 667.227631156098,
+          "forecast_h1_rmse_red_pct": -25.670362760266862,
+          "forecast_h24_rmse_raw_kwh": 1487.4466928683157,
+          "forecast_h24_rmse_san_kwh": 1430.3668384078117,
+          "forecast_h24_rmse_red_pct": 3.8374386614443443,
+          "clean_feeder_peak_drift_pct": 0.5497785532851571,
+          "clean_tou_bill_drift_usd": 52194.89015625045,
+          "clean_tou_bill_drift_pct": 1.4299786339048544,
+          "anom_tou_bill_adjustment_usd": 80533.59566406254,
+          "anom_tou_bill_adjustment_pct": 1.3514758575798067,
+          "anom_feeder_peak_raw_kwh": 23434.69921875,
+          "anom_feeder_peak_san_kwh": 23155.201171875,
+          "anom_feeder_peak_delta_pct": -1.1926675237690905
+        },
+        "NaiveOnlineTTA": {
+          "n_meters": 84.0,
+          "n_hours": 3672.0,
+          "forecast_h1_rmse_raw_kwh": 530.934753828096,
+          "forecast_h1_rmse_san_kwh": 651.6606533049298,
+          "forecast_h1_rmse_red_pct": -22.738368247018553,
+          "forecast_h24_rmse_raw_kwh": 1487.4466928683157,
+          "forecast_h24_rmse_san_kwh": 1451.7535851775874,
+          "forecast_h24_rmse_red_pct": 2.399622646099643,
+          "clean_feeder_peak_drift_pct": 0.4934954510951294,
+          "clean_tou_bill_drift_usd": 27591.19320312515,
+          "clean_tou_bill_drift_pct": 0.755913397773192,
+          "anom_tou_bill_adjustment_usd": 13925.49169921875,
+          "anom_tou_bill_adjustment_pct": 0.23369086753468274,
+          "anom_feeder_peak_raw_kwh": 23434.69921875,
+          "anom_feeder_peak_san_kwh": 23397.57421875,
+          "anom_feeder_peak_delta_pct": -0.15841893106226193
+        }
+      },
+      "counterfactual_feeder": {
+        "Raw_Attacked": {
+          "cf_feeder_h1_rmse_kwh": 1340.7954331139704,
+          "cf_tou_bill_mae_usd": 2234.335806640622,
+          "cf_tou_bill_mape_pct": 1.223435911110812,
+          "cf_feeder_peak_mape_pct": 1.7550063107982226
+        },
+        "ConformalLevMamba_v3": {
+          "cf_feeder_h1_rmse_kwh": 1283.586457810993,
+          "cf_tou_bill_mae_usd": 1693.1369680989562,
+          "cf_tou_bill_mape_pct": 0.9343008478855137,
+          "cf_feeder_peak_mape_pct": 1.3592256284315876
+        },
+        "AstuteEditMamba_v3": {
+          "cf_feeder_h1_rmse_kwh": 1305.0819150728591,
+          "cf_tou_bill_mae_usd": 1693.7841972656247,
+          "cf_tou_bill_mape_pct": 0.932537831980183,
+          "cf_feeder_peak_mape_pct": 1.5202544608159025
+        },
+        "ModernTCN": {
+          "cf_feeder_h1_rmse_kwh": 820.1079559671796,
+          "cf_tou_bill_mae_usd": 1526.9406645507806,
+          "cf_tou_bill_mape_pct": 0.862158007046361,
+          "cf_feeder_peak_mape_pct": 1.1419492171219714
+        },
+        "GDN": {
+          "cf_feeder_h1_rmse_kwh": 2732.6420144966946,
+          "cf_tou_bill_mae_usd": 8450.293110188803,
+          "cf_tou_bill_mape_pct": 4.727478387606933,
+          "cf_feeder_peak_mape_pct": 13.274849511963302
+        },
+        "TranAD": {
+          "cf_feeder_h1_rmse_kwh": 749.5154003759865,
+          "cf_tou_bill_mae_usd": 2196.521857910159,
+          "cf_tou_bill_mape_pct": 1.2199475260466037,
+          "cf_feeder_peak_mape_pct": 2.2513071063723555
+        },
+        "AnomalyTransformer": {
+          "cf_feeder_h1_rmse_kwh": 996.5756279069833,
+          "cf_tou_bill_mae_usd": 3322.8398958333323,
+          "cf_tou_bill_mape_pct": 1.8523240713052762,
+          "cf_feeder_peak_mape_pct": 3.006113608344018
+        },
+        "SAITS": {
+          "cf_feeder_h1_rmse_kwh": 718.1726704215594,
+          "cf_tou_bill_mae_usd": 2627.5279433593746,
+          "cf_tou_bill_mape_pct": 1.4521062401829812,
+          "cf_feeder_peak_mape_pct": 2.0327417716082583
+        },
+        "NaiveOnlineTTA": {
+          "cf_feeder_h1_rmse_kwh": 805.5456574236089,
+          "cf_tou_bill_mae_usd": 1387.1428108723962,
+          "cf_tou_bill_mape_pct": 0.783218176873162,
+          "cf_feeder_peak_mape_pct": 1.1249275090098318
+        }
+      }
+    }
+  },
+  "summary_mean_std": {
+    "real_stream": {
+      "Raw_Attacked": {
+        "n_meters": {
+          "mean": 84.0,
+          "std": 0.0
+        },
+        "n_hours": {
+          "mean": 3672.0,
+          "std": 0.0
+        },
+        "forecast_h1_rmse_raw_kwh": {
+          "mean": 530.934753828096,
+          "std": 0.0
+        },
+        "forecast_h1_rmse_san_kwh": {
+          "mean": 530.934753828096,
+          "std": 0.0
+        },
+        "forecast_h1_rmse_red_pct": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "forecast_h24_rmse_raw_kwh": {
+          "mean": 1487.4466928683157,
+          "std": 0.0
+        },
+        "forecast_h24_rmse_san_kwh": {
+          "mean": 1487.4466928683157,
+          "std": 0.0
+        },
+        "forecast_h24_rmse_red_pct": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "clean_feeder_peak_drift_pct": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "clean_tou_bill_drift_usd": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "clean_tou_bill_drift_pct": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "anom_tou_bill_adjustment_usd": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "anom_tou_bill_adjustment_pct": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "anom_feeder_peak_raw_kwh": {
+          "mean": 23434.69921875,
+          "std": 0.0
+        },
+        "anom_feeder_peak_san_kwh": {
+          "mean": 23434.69921875,
+          "std": 0.0
+        },
+        "anom_feeder_peak_delta_pct": {
+          "mean": 0.0,
+          "std": 0.0
+        }
+      },
+      "ConformalLevMamba_v3": {
+        "n_meters": {
+          "mean": 84.0,
+          "std": 0.0
+        },
+        "n_hours": {
+          "mean": 3672.0,
+          "std": 0.0
+        },
+        "forecast_h1_rmse_raw_kwh": {
+          "mean": 530.934753828096,
+          "std": 0.0
+        },
+        "forecast_h1_rmse_san_kwh": {
+          "mean": 664.0797848587655,
+          "std": 89.77936368961718
+        },
+        "forecast_h1_rmse_red_pct": {
+          "mean": -25.077475164449066,
+          "std": 16.909679210543
+        },
+        "forecast_h24_rmse_raw_kwh": {
+          "mean": 1487.4466928683157,
+          "std": 0.0
+        },
+        "forecast_h24_rmse_san_kwh": {
+          "mean": 1491.3230364609415,
+          "std": 8.9546181635414
+        },
+        "forecast_h24_rmse_red_pct": {
+          "mean": -0.26060386642500805,
+          "std": 0.6020127112100921
+        },
+        "clean_feeder_peak_drift_pct": {
+          "mean": 1.9201750707359146,
+          "std": 0.2070191703597753
+        },
+        "clean_tou_bill_drift_usd": {
+          "mean": 8666.486829427226,
+          "std": 2892.298836746684
+        },
+        "clean_tou_bill_drift_pct": {
+          "mean": 0.23743494736744233,
+          "std": 0.0792400468136695
+        },
+        "anom_tou_bill_adjustment_usd": {
+          "mean": 12658.772571614632,
+          "std": 2403.241933915703
+        },
+        "anom_tou_bill_adjustment_pct": {
+          "mean": 0.21243339970184563,
+          "std": 0.040330043962756225
+        },
+        "anom_feeder_peak_raw_kwh": {
+          "mean": 23434.69921875,
+          "std": 0.0
+        },
+        "anom_feeder_peak_san_kwh": {
+          "mean": 23434.69921875,
+          "std": 0.0
+        },
+        "anom_feeder_peak_delta_pct": {
+          "mean": 0.0,
+          "std": 0.0
+        }
+      },
+      "AstuteEditMamba_v3": {
+        "n_meters": {
+          "mean": 84.0,
+          "std": 0.0
+        },
+        "n_hours": {
+          "mean": 3672.0,
+          "std": 0.0
+        },
+        "forecast_h1_rmse_raw_kwh": {
+          "mean": 530.934753828096,
+          "std": 0.0
+        },
+        "forecast_h1_rmse_san_kwh": {
+          "mean": 631.170998788494,
+          "std": 17.588221859024827
+        },
+        "forecast_h1_rmse_red_pct": {
+          "mean": -18.87920205593701,
+          "std": 3.312689879916859
+        },
+        "forecast_h24_rmse_raw_kwh": {
+          "mean": 1487.4466928683157,
+          "std": 0.0
+        },
+        "forecast_h24_rmse_san_kwh": {
+          "mean": 1486.315102700549,
+          "std": 1.114198104359192
+        },
+        "forecast_h24_rmse_red_pct": {
+          "mean": 0.07607601490474532,
+          "std": 0.07490675865570885
+        },
+        "clean_feeder_peak_drift_pct": {
+          "mean": 0.5603766410888854,
+          "std": 0.9706008137407387
+        },
+        "clean_tou_bill_drift_usd": {
+          "mean": 6737.303281250254,
+          "std": 569.8194820774747
+        },
+        "clean_tou_bill_drift_pct": {
+          "mean": 0.1845812820658119,
+          "std": 0.015611292257043705
+        },
+        "anom_tou_bill_adjustment_usd": {
+          "mean": 13120.250592448438,
+          "std": 979.2997080616965
+        },
+        "anom_tou_bill_adjustment_pct": {
+          "mean": 0.22017770068354028,
+          "std": 0.01643413412585198
+        },
+        "anom_feeder_peak_raw_kwh": {
+          "mean": 23434.69921875,
+          "std": 0.0
+        },
+        "anom_feeder_peak_san_kwh": {
+          "mean": 23434.69921875,
+          "std": 0.0
+        },
+        "anom_feeder_peak_delta_pct": {
+          "mean": 0.0,
+          "std": 0.0
+        }
+      },
+      "RobustZ_SubPCA": {
+        "n_meters": {
+          "mean": 84.0,
+          "std": 0.0
+        },
+        "n_hours": {
+          "mean": 3672.0,
+          "std": 0.0
+        },
+        "forecast_h1_rmse_raw_kwh": {
+          "mean": 530.934753828096,
+          "std": 0.0
+        },
+        "forecast_h1_rmse_san_kwh": {
+          "mean": 616.3688341289034,
+          "std": 0.0
+        },
+        "forecast_h1_rmse_red_pct": {
+          "mean": -16.091257858864694,
+          "std": 0.0
+        },
+        "forecast_h24_rmse_raw_kwh": {
+          "mean": 1487.4466928683157,
+          "std": 0.0
+        },
+        "forecast_h24_rmse_san_kwh": {
+          "mean": 1475.3517626654602,
+          "std": 0.0
+        },
+        "forecast_h24_rmse_red_pct": {
+          "mean": 0.8131336915027357,
+          "std": 0.0
+        },
+        "clean_feeder_peak_drift_pct": {
+          "mean": 0.13080502976012318,
+          "std": 0.0
+        },
+        "clean_tou_bill_drift_usd": {
+          "mean": 23133.120058593806,
+          "std": 0.0
+        },
+        "clean_tou_bill_drift_pct": {
+          "mean": 0.6337759753937057,
+          "std": 0.0
+        },
+        "anom_tou_bill_adjustment_usd": {
+          "mean": 38620.586015624925,
+          "std": 0.0
+        },
+        "anom_tou_bill_adjustment_pct": {
+          "mean": 0.6481119981706329,
+          "std": 0.0
+        },
+        "anom_feeder_peak_raw_kwh": {
+          "mean": 23434.69921875,
+          "std": 0.0
+        },
+        "anom_feeder_peak_san_kwh": {
+          "mean": 23434.69921875,
+          "std": 0.0
+        },
+        "anom_feeder_peak_delta_pct": {
+          "mean": 0.0,
+          "std": 0.0
+        }
+      },
+      "ModernTCN": {
+        "n_meters": {
+          "mean": 84.0,
+          "std": 0.0
+        },
+        "n_hours": {
+          "mean": 3672.0,
+          "std": 0.0
+        },
+        "forecast_h1_rmse_raw_kwh": {
+          "mean": 530.934753828096,
+          "std": 0.0
+        },
+        "forecast_h1_rmse_san_kwh": {
+          "mean": 644.2870530263109,
+          "std": 48.60024871467113
+        },
+        "forecast_h1_rmse_red_pct": {
+          "mean": -21.34957231202758,
+          "std": 9.153713966595364
+        },
+        "forecast_h24_rmse_raw_kwh": {
+          "mean": 1487.4466928683157,
+          "std": 0.0
+        },
+        "forecast_h24_rmse_san_kwh": {
+          "mean": 1456.3798703581704,
+          "std": 8.045218355774768
+        },
+        "forecast_h24_rmse_red_pct": {
+          "mean": 2.0886007316495907,
+          "std": 0.5408743986825357
+        },
+        "clean_feeder_peak_drift_pct": {
+          "mean": 1.3826849123082443,
+          "std": 0.37173181163420843
+        },
+        "clean_tou_bill_drift_usd": {
+          "mean": 12708.589375000136,
+          "std": 8415.453651199246
+        },
+        "clean_tou_bill_drift_pct": {
+          "mean": 0.3481760612756877,
+          "std": 0.23055741433321955
+        },
+        "anom_tou_bill_adjustment_usd": {
+          "mean": 6104.465585937102,
+          "std": 5089.855621710777
+        },
+        "anom_tou_bill_adjustment_pct": {
+          "mean": 0.10244218943402121,
+          "std": 0.0854154956647315
+        },
+        "anom_feeder_peak_raw_kwh": {
+          "mean": 23434.69921875,
+          "std": 0.0
+        },
+        "anom_feeder_peak_san_kwh": {
+          "mean": 23458.015625,
+          "std": 55.34491427385379
+        },
+        "anom_feeder_peak_delta_pct": {
+          "mean": 0.09949522301248333,
+          "std": 0.23616652280125092
+        }
+      },
+      "GDN": {
+        "n_meters": {
+          "mean": 84.0,
+          "std": 0.0
+        },
+        "n_hours": {
+          "mean": 3672.0,
+          "std": 0.0
+        },
+        "forecast_h1_rmse_raw_kwh": {
+          "mean": 530.934753828096,
+          "std": 0.0
+        },
+        "forecast_h1_rmse_san_kwh": {
+          "mean": 4119.249775781303,
+          "std": 4318.0126068077425
+        },
+        "forecast_h1_rmse_red_pct": {
+          "mean": -675.8485851756877,
+          "std": 813.2849800609987
+        },
+        "forecast_h24_rmse_raw_kwh": {
+          "mean": 1487.4466928683157,
+          "std": 0.0
+        },
+        "forecast_h24_rmse_san_kwh": {
+          "mean": 1759.185288262268,
+          "std": 299.2632151289721
+        },
+        "forecast_h24_rmse_red_pct": {
+          "mean": -18.268795560662777,
+          "std": 20.11925647916083
+        },
+        "clean_feeder_peak_drift_pct": {
+          "mean": 35.47535364659148,
+          "std": 41.957369518951666
+        },
+        "clean_tou_bill_drift_usd": {
+          "mean": 525099.9123828127,
+          "std": 638311.0061390976
+        },
+        "clean_tou_bill_drift_pct": {
+          "mean": 14.386114294424154,
+          "std": 17.487748280200442
+        },
+        "anom_tou_bill_adjustment_usd": {
+          "mean": 1120521.7255598956,
+          "std": 1228466.5207155722
+        },
+        "anom_tou_bill_adjustment_pct": {
+          "mean": 18.80405373063002,
+          "std": 20.615531082427864
+        },
+        "anom_feeder_peak_raw_kwh": {
+          "mean": 23434.69921875,
+          "std": 0.0
+        },
+        "anom_feeder_peak_san_kwh": {
+          "mean": 40568.815755208336,
+          "std": 11452.318104698294
+        },
+        "anom_feeder_peak_delta_pct": {
+          "mean": 73.1143010478641,
+          "std": 48.86906376649948
+        }
+      },
+      "TranAD": {
+        "n_meters": {
+          "mean": 84.0,
+          "std": 0.0
+        },
+        "n_hours": {
+          "mean": 3672.0,
+          "std": 0.0
+        },
+        "forecast_h1_rmse_raw_kwh": {
+          "mean": 530.934753828096,
+          "std": 0.0
+        },
+        "forecast_h1_rmse_san_kwh": {
+          "mean": 717.4666251220682,
+          "std": 102.32309607750639
+        },
+        "forecast_h1_rmse_red_pct": {
+          "mean": -35.1327295772329,
+          "std": 19.27225432875622
+        },
+        "forecast_h24_rmse_raw_kwh": {
+          "mean": 1487.4466928683157,
+          "std": 0.0
+        },
+        "forecast_h24_rmse_san_kwh": {
+          "mean": 1423.233182052841,
+          "std": 2.29866024345378
+        },
+        "forecast_h24_rmse_red_pct": {
+          "mean": 4.317029384874881,
+          "std": 0.15453731918426988
+        },
+        "clean_feeder_peak_drift_pct": {
+          "mean": 1.0377385923375717,
+          "std": 0.8780834809900279
+        },
+        "clean_tou_bill_drift_usd": {
+          "mean": 39661.2378515626,
+          "std": 37272.21491720772
+        },
+        "clean_tou_bill_drift_pct": {
+          "mean": 1.086595307551601,
+          "std": 1.0211434646258035
+        },
+        "anom_tou_bill_adjustment_usd": {
+          "mean": 66169.25443359371,
+          "std": 53323.05561327363
+        },
+        "anom_tou_bill_adjustment_pct": {
+          "mean": 1.110420429432821,
+          "std": 0.8948417330617593
+        },
+        "anom_feeder_peak_raw_kwh": {
+          "mean": 23434.69921875,
+          "std": 0.0
+        },
+        "anom_feeder_peak_san_kwh": {
+          "mean": 23404.724609375,
+          "std": 94.81974470086881
+        },
+        "anom_feeder_peak_delta_pct": {
+          "mean": -0.12790695154737658,
+          "std": 0.4046125952621741
+        }
+      },
+      "AnomalyTransformer": {
+        "n_meters": {
+          "mean": 84.0,
+          "std": 0.0
+        },
+        "n_hours": {
+          "mean": 3672.0,
+          "std": 0.0
+        },
+        "forecast_h1_rmse_raw_kwh": {
+          "mean": 530.934753828096,
+          "std": 0.0
+        },
+        "forecast_h1_rmse_san_kwh": {
+          "mean": 914.0839961819532,
+          "std": 166.74372514306367
+        },
+        "forecast_h1_rmse_red_pct": {
+          "mean": -72.16503338523437,
+          "std": 31.405690424449272
+        },
+        "forecast_h24_rmse_raw_kwh": {
+          "mean": 1487.4466928683157,
+          "std": 0.0
+        },
+        "forecast_h24_rmse_san_kwh": {
+          "mean": 1435.4789815780211,
+          "std": 13.300080472400438
+        },
+        "forecast_h24_rmse_red_pct": {
+          "mean": 3.4937528544356113,
+          "std": 0.8941551005604945
+        },
+        "clean_feeder_peak_drift_pct": {
+          "mean": 0.5520597806910426,
+          "std": 0.6271833422243895
+        },
+        "clean_tou_bill_drift_usd": {
+          "mean": 72431.80222005195,
+          "std": 27679.551344559855
+        },
+        "clean_tou_bill_drift_pct": {
+          "mean": 1.9844074636392934,
+          "std": 0.7583341376962941
+        },
+        "anom_tou_bill_adjustment_usd": {
+          "mean": 88223.91587890685,
+          "std": 34982.950303783386
+        },
+        "anom_tou_bill_adjustment_pct": {
+          "mean": 1.48053109250033,
+          "std": 0.5870669547612798
+        },
+        "anom_feeder_peak_raw_kwh": {
+          "mean": 23434.69921875,
+          "std": 0.0
+        },
+        "anom_feeder_peak_san_kwh": {
+          "mean": 23435.6484375,
+          "std": 38.003563161738946
+        },
+        "anom_feeder_peak_delta_pct": {
+          "mean": 0.004050484032841917,
+          "std": 0.16216791522262192
+        }
+      },
+      "SAITS": {
+        "n_meters": {
+          "mean": 84.0,
+          "std": 0.0
+        },
+        "n_hours": {
+          "mean": 3672.0,
+          "std": 0.0
+        },
+        "forecast_h1_rmse_raw_kwh": {
+          "mean": 530.934753828096,
+          "std": 0.0
+        },
+        "forecast_h1_rmse_san_kwh": {
+          "mean": 700.2744610776173,
+          "std": 35.76482791488835
+        },
+        "forecast_h1_rmse_red_pct": {
+          "mean": -31.89463602232931,
+          "std": 6.736200193530399
+        },
+        "forecast_h24_rmse_raw_kwh": {
+          "mean": 1487.4466928683157,
+          "std": 0.0
+        },
+        "forecast_h24_rmse_san_kwh": {
+          "mean": 1434.101471808407,
+          "std": 7.428725187413436
+        },
+        "forecast_h24_rmse_red_pct": {
+          "mean": 3.5863618720372714,
+          "std": 0.499427994497622
+        },
+        "clean_feeder_peak_drift_pct": {
+          "mean": 1.6332241477430607,
+          "std": 1.0892506868286917
+        },
+        "clean_tou_bill_drift_usd": {
+          "mean": 62647.864479167074,
+          "std": 9324.914220777493
+        },
+        "clean_tou_bill_drift_pct": {
+          "mean": 1.716357815809059,
+          "std": 0.25547382241421435
+        },
+        "anom_tou_bill_adjustment_usd": {
+          "mean": 102786.07195963555,
+          "std": 19369.964726340437
+        },
+        "anom_tou_bill_adjustment_pct": {
+          "mean": 1.7249061538040447,
+          "std": 0.3250573810092934
+        },
+        "anom_feeder_peak_raw_kwh": {
+          "mean": 23434.69921875,
+          "std": 0.0
+        },
+        "anom_feeder_peak_san_kwh": {
+          "mean": 23133.458984375,
+          "std": 61.180513912460505
+        },
+        "anom_feeder_peak_delta_pct": {
+          "mean": -1.2854452773773133,
+          "std": 0.26106805699264213
+        }
+      },
+      "NaiveOnlineTTA": {
+        "n_meters": {
+          "mean": 84.0,
+          "std": 0.0
+        },
+        "n_hours": {
+          "mean": 3672.0,
+          "std": 0.0
+        },
+        "forecast_h1_rmse_raw_kwh": {
+          "mean": 530.934753828096,
+          "std": 0.0
+        },
+        "forecast_h1_rmse_san_kwh": {
+          "mean": 609.6234165613358,
+          "std": 52.138263553752665
+        },
+        "forecast_h1_rmse_red_pct": {
+          "mean": -14.820778290719579,
+          "std": 9.820088660203586
+        },
+        "forecast_h24_rmse_raw_kwh": {
+          "mean": 1487.4466928683157,
+          "std": 0.0
+        },
+        "forecast_h24_rmse_san_kwh": {
+          "mean": 1446.4966695106398,
+          "std": 10.79434125363327
+        },
+        "forecast_h24_rmse_red_pct": {
+          "mean": 2.753041406728323,
+          "std": 0.7256960068140674
+        },
+        "clean_feeder_peak_drift_pct": {
+          "mean": 0.9900087186862373,
+          "std": 0.6172706835149081
+        },
+        "clean_tou_bill_drift_usd": {
+          "mean": 17266.35688151031,
+          "std": 14474.602096422268
+        },
+        "clean_tou_bill_drift_pct": {
+          "mean": 0.4730448009761556,
+          "std": 0.3965593503539461
+        },
+        "anom_tou_bill_adjustment_usd": {
+          "mean": 13757.494394531162,
+          "std": 8586.223775900886
+        },
+        "anom_tou_bill_adjustment_pct": {
+          "mean": 0.23087161800842484,
+          "std": 0.1440898552364774
+        },
+        "anom_feeder_peak_raw_kwh": {
+          "mean": 23434.69921875,
+          "std": 0.0
+        },
+        "anom_feeder_peak_san_kwh": {
+          "mean": 23416.369791666668,
+          "std": 18.566889217191193
+        },
+        "anom_feeder_peak_delta_pct": {
+          "mean": -0.0782149022363728,
+          "std": 0.07922819509599638
+        }
+      }
+    },
+    "counterfactual_feeder": {
+      "Raw_Attacked": {
+        "cf_feeder_h1_rmse_kwh": {
+          "mean": 1393.7052138897554,
+          "std": 61.880430027547824
+        },
+        "cf_tou_bill_mae_usd": {
+          "mean": 2215.023040256074,
+          "std": 52.190013566765444
+        },
+        "cf_tou_bill_mape_pct": {
+          "mean": 1.2459051922161324,
+          "std": 0.019626919532752286
+        },
+        "cf_feeder_peak_mape_pct": {
+          "mean": 1.72987901678072,
+          "std": 0.33966798237283086
+        }
+      },
+      "ConformalLevMamba_v3": {
+        "cf_feeder_h1_rmse_kwh": {
+          "mean": 1389.064655278528,
+          "std": 112.62070780406444
+        },
+        "cf_tou_bill_mae_usd": {
+          "mean": 1747.936758517795,
+          "std": 88.61566131382469
+        },
+        "cf_tou_bill_mape_pct": {
+          "mean": 0.984353652321786,
+          "std": 0.051242128420981074
+        },
+        "cf_feeder_peak_mape_pct": {
+          "mean": 1.3681312388625833,
+          "std": 0.28272148307793227
+        }
+      },
+      "AstuteEditMamba_v3": {
+        "cf_feeder_h1_rmse_kwh": {
+          "mean": 1431.5828756171095,
+          "std": 128.00903310313848
+        },
+        "cf_tou_bill_mae_usd": {
+          "mean": 1742.5316571180563,
+          "std": 120.24659007723626
+        },
+        "cf_tou_bill_mape_pct": {
+          "mean": 0.9802544769367273,
+          "std": 0.06401342280199587
+        },
+        "cf_feeder_peak_mape_pct": {
+          "mean": 1.531717114700692,
+          "std": 0.3476230679793483
+        }
+      },
+      "RobustZ_SubPCA": {
+        "cf_feeder_h1_rmse_kwh": {
+          "mean": 704.7032303354194,
+          "std": 0.0
+        },
+        "cf_tou_bill_mae_usd": {
+          "mean": 1302.1790434570307,
+          "std": 0.0
+        },
+        "cf_tou_bill_mape_pct": {
+          "mean": 0.7379116107983376,
+          "std": 0.0
+        },
+        "cf_feeder_peak_mape_pct": {
+          "mean": 0.6510158221681087,
+          "std": 0.0
+        }
+      },
+      "ModernTCN": {
+        "cf_feeder_h1_rmse_kwh": {
+          "mean": 825.8258628943444,
+          "std": 67.36833530690947
+        },
+        "cf_tou_bill_mae_usd": {
+          "mean": 1582.515512966579,
+          "std": 69.1743296600961
+        },
+        "cf_tou_bill_mape_pct": {
+          "mean": 0.9014850211952847,
+          "std": 0.05232234582486219
+        },
+        "cf_feeder_peak_mape_pct": {
+          "mean": 1.0686809953503051,
+          "std": 0.08842669797299947
+        }
+      },
+      "GDN": {
+        "cf_feeder_h1_rmse_kwh": {
+          "mean": 4794.381701732924,
+          "std": 4129.145526606116
+        },
+        "cf_tou_bill_mae_usd": {
+          "mean": 29838.471391547308,
+          "std": 34523.62219116032
+        },
+        "cf_tou_bill_mape_pct": {
+          "mean": 16.995001587373626,
+          "std": 19.747806391302813
+        },
+        "cf_feeder_peak_mape_pct": {
+          "mean": 23.488040016249087,
+          "std": 17.05599572374658
+        }
+      },
+      "TranAD": {
+        "cf_feeder_h1_rmse_kwh": {
+          "mean": 827.9755262189316,
+          "std": 70.09460422772695
+        },
+        "cf_tou_bill_mae_usd": {
+          "mean": 2713.3456652560767,
+          "std": 876.9485807703078
+        },
+        "cf_tou_bill_mape_pct": {
+          "mean": 1.5279752509823366,
+          "std": 0.4799675539959816
+        },
+        "cf_feeder_peak_mape_pct": {
+          "mean": 2.478445762439563,
+          "std": 0.9173828317046703
+        }
+      },
+      "AnomalyTransformer": {
+        "cf_feeder_h1_rmse_kwh": {
+          "mean": 933.773477936628,
+          "std": 77.90879931134718
+        },
+        "cf_tou_bill_mae_usd": {
+          "mean": 3188.3888127170135,
+          "std": 1055.5297836713987
+        },
+        "cf_tou_bill_mape_pct": {
+          "mean": 1.7689807387169265,
+          "std": 0.5806957089118707
+        },
+        "cf_feeder_peak_mape_pct": {
+          "mean": 3.1332773679165817,
+          "std": 0.6397359999843059
+        }
+      },
+      "SAITS": {
+        "cf_feeder_h1_rmse_kwh": {
+          "mean": 767.6835711593841,
+          "std": 50.73328451913954
+        },
+        "cf_tou_bill_mae_usd": {
+          "mean": 3116.279596950957,
+          "std": 431.2951740329496
+        },
+        "cf_tou_bill_mape_pct": {
+          "mean": 1.7243865329227468,
+          "std": 0.24005743756912623
+        },
+        "cf_feeder_peak_mape_pct": {
+          "mean": 2.5662804471729586,
+          "std": 0.4631463544266904
+        }
+      },
+      "NaiveOnlineTTA": {
+        "cf_feeder_h1_rmse_kwh": {
+          "mean": 821.4951646777099,
+          "std": 66.27391899263966
+        },
+        "cf_tou_bill_mae_usd": {
+          "mean": 1510.901271321615,
+          "std": 110.6326440673008
+        },
+        "cf_tou_bill_mape_pct": {
+          "mean": 0.8601843551242413,
+          "std": 0.07250845693733542
+        },
+        "cf_feeder_peak_mape_pct": {
+          "mean": 1.0492998107361744,
+          "std": 0.08735378461005076
+        }
+      }
+    }
+  }
+}

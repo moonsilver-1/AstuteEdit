@@ -1,0 +1,2403 @@
+{
+  "timestamp_utc": "2026-11-27T11:35:27.051312+00:00",
+  "platform": {
+    "board_tag": "jetson_orin_nano",
+    "board_model": "NVIDIA Orin Nano Developer Kit",
+    "arch": "aarch64",
+    "os": "Linux 5.10.104-tegra",
+    "cpu_model": "ARMv8 Processor rev 1 (v8l)",
+    "cpu_cores_logical": 6,
+    "ram_total_gb": 7.16,
+    "cpu_governor": "schedutil",
+    "cpu_cur_mhz": 1510.4,
+    "cpu_max_mhz": 1510.4,
+    "l4t_release": "# R35 (release), REVISION: 3.1, GCID: 32827747, BOARD: t186ref, EABI: aarch64, DATE: Sun Mar 19 15:19:21 UTC 2023",
+    "jetson_nvpmodel": "NV Power Mode: 15W | 0"
+  },
+  "torch_version": "1.12.0a0+2c916ef.nv22.3",
+  "power_sensor": "jetson_ina3221_sysfs",
+  "idle_telemetry": {
+    "available": true,
+    "source": "jetson_ina3221_sysfs",
+    "n_samples": 28,
+    "power_total_mean_w": 5.632413714285713,
+    "power_total_std_w": 0.6421243963393729,
+    "power_total_max_w": 7.76224,
+    "power_core_mean_w": 1.2822948571428567,
+    "rails_mean_w": {
+      "VDD_IN": 5.632413714285713,
+      "VDD_CPU_GPU_CV": 1.2822948571428567,
+      "VDD_SOC": 1.5119222857142856,
+      "ch4": 8.71178285714286
+    },
+    "temp_mean_c": 45.566607142857144,
+    "temp_peak_c": 46.406
+  },
+  "temp_start_c": 45.656,
+  "hai23_all_methods_cpu": {
+    "SubPCA": {
+      "params": 0,
+      "by_horizon": {
+        "32": {
+          "mean_ms": 0.03058079999959773,
+          "p50_ms": 0.030015999982424546,
+          "p95_ms": 0.031014399951345688,
+          "p99_ms": 0.04919039996821075,
+          "max_ms": 0.08310400005484553,
+          "power": {
+            "available": true,
+            "source": "jetson_ina3221_sysfs",
+            "n_samples": 4,
+            "power_total_mean_w": 5.760608000000001,
+            "power_total_std_w": 0.19266669582468074,
+            "power_total_max_w": 5.91136,
+            "power_core_mean_w": 1.475984,
+            "rails_mean_w": {
+              "VDD_IN": 5.760608000000001,
+              "VDD_CPU_GPU_CV": 1.475984,
+              "VDD_SOC": 1.5078239999999998,
+              "ch4": 9.97504
+            },
+            "temp_mean_c": 45.647999999999996,
+            "temp_peak_c": 45.843,
+            "sustained_iters": 99557,
+            "sustained_elapsed_s": 3.0000021759999527,
+            "sustained_mean_ms": 0.030133513223579985,
+            "throughput_hz": 33185.642596014426,
+            "energy_total_mj_per_tick": 0.1735873573438607,
+            "power_delta_w": 0.12819428571428837,
+            "energy_delta_mj_per_tick": 0.003862944203758899
+          }
+        },
+        "128": {
+          "mean_ms": 0.03058079999959773,
+          "p50_ms": 0.030015999982424546,
+          "p95_ms": 0.031014399951345688,
+          "p99_ms": 0.04919039996821075,
+          "max_ms": 0.08310400005484553,
+          "power": null
+        },
+        "512": {
+          "mean_ms": 0.03058079999959773,
+          "p50_ms": 0.030015999982424546,
+          "p95_ms": 0.031014399951345688,
+          "p99_ms": 0.04919039996821075,
+          "max_ms": 0.08310400005484553,
+          "power": {
+            "available": true,
+            "source": "jetson_ina3221_sysfs",
+            "n_samples": 4,
+            "power_total_mean_w": 5.760608000000001,
+            "power_total_std_w": 0.19266669582468074,
+            "power_total_max_w": 5.91136,
+            "power_core_mean_w": 1.475984,
+            "rails_mean_w": {
+              "VDD_IN": 5.760608000000001,
+              "VDD_CPU_GPU_CV": 1.475984,
+              "VDD_SOC": 1.5078239999999998,
+              "ch4": 9.97504
+            },
+            "temp_mean_c": 45.647999999999996,
+            "temp_peak_c": 45.843,
+            "sustained_iters": 99557,
+            "sustained_elapsed_s": 3.0000021759999527,
+            "sustained_mean_ms": 0.030133513223579985,
+            "throughput_hz": 33185.642596014426,
+            "energy_total_mj_per_tick": 0.1735873573438607,
+            "power_delta_w": 0.12819428571428837,
+            "energy_delta_mj_per_tick": 0.003862944203758899
+          }
+        }
+      }
+    },
+    "AstuteEdit_Nominal": {
+      "params": 66681,
+      "by_horizon": {
+        "32": {
+          "mean_ms": 1.1833002666605807,
+          "p50_ms": 1.1781600000517756,
+          "p95_ms": 1.228468800002247,
+          "p99_ms": 1.2642336000544674,
+          "max_ms": 1.3659520000146586,
+          "power": {
+            "available": true,
+            "source": "jetson_ina3221_sysfs",
+            "n_samples": 28,
+            "power_total_mean_w": 5.928832,
+            "power_total_std_w": 0.022929110929122344,
+            "power_total_max_w": 5.992896,
+            "power_core_mean_w": 1.506048,
+            "rails_mean_w": {
+              "VDD_IN": 5.928832,
+              "VDD_CPU_GPU_CV": 1.506048,
+              "VDD_SOC": 1.5089554285714288,
+              "ch4": 10.579908571428572
+            },
+            "temp_mean_c": 45.77532142857142,
+            "temp_peak_c": 46.062,
+            "sustained_iters": 2454,
+            "sustained_elapsed_s": 3.0011838399999533,
+            "sustained_mean_ms": 1.2229762999184814,
+            "throughput_hz": 817.6773336218012,
+            "energy_total_mj_per_tick": 7.25082102219829,
+            "power_delta_w": 0.29641828571428697,
+            "energy_delta_mj_per_tick": 0.36251253829103797
+          }
+        },
+        "128": {
+          "mean_ms": 1.1833002666605807,
+          "p50_ms": 1.1781600000517756,
+          "p95_ms": 1.228468800002247,
+          "p99_ms": 1.2642336000544674,
+          "max_ms": 1.3659520000146586,
+          "power": null
+        },
+        "512": {
+          "mean_ms": 1.1833002666605807,
+          "p50_ms": 1.1781600000517756,
+          "p95_ms": 1.228468800002247,
+          "p99_ms": 1.2642336000544674,
+          "max_ms": 1.3659520000146586,
+          "power": {
+            "available": true,
+            "source": "jetson_ina3221_sysfs",
+            "n_samples": 28,
+            "power_total_mean_w": 5.928832,
+            "power_total_std_w": 0.022929110929122344,
+            "power_total_max_w": 5.992896,
+            "power_core_mean_w": 1.506048,
+            "rails_mean_w": {
+              "VDD_IN": 5.928832,
+              "VDD_CPU_GPU_CV": 1.506048,
+              "VDD_SOC": 1.5089554285714288,
+              "ch4": 10.579908571428572
+            },
+            "temp_mean_c": 45.77532142857142,
+            "temp_peak_c": 46.062,
+            "sustained_iters": 2454,
+            "sustained_elapsed_s": 3.0011838399999533,
+            "sustained_mean_ms": 1.2229762999184814,
+            "throughput_hz": 817.6773336218012,
+            "energy_total_mj_per_tick": 7.25082102219829,
+            "power_delta_w": 0.29641828571428697,
+            "energy_delta_mj_per_tick": 0.36251253829103797
+          }
+        }
+      }
+    },
+    "AstuteEdit_WCET": {
+      "params": 66681,
+      "by_horizon": {
+        "32": {
+          "mean_ms": 1.7215336000030372,
+          "p50_ms": 1.7167039999321787,
+          "p95_ms": 1.775787200006107,
+          "p99_ms": 1.8597769600819447,
+          "max_ms": 1.8630399999892688,
+          "power": {
+            "available": true,
+            "source": "jetson_ina3221_sysfs",
+            "n_samples": 28,
+            "power_total_mean_w": 5.956496,
+            "power_total_std_w": 0.047915453540585316,
+            "power_total_max_w": 6.033664,
+            "power_core_mean_w": 1.506048,
+            "rails_mean_w": {
+              "VDD_IN": 5.956496,
+              "VDD_CPU_GPU_CV": 1.506048,
+              "VDD_SOC": 1.522038857142857,
+              "ch4": 10.68714285714286
+            },
+            "temp_mean_c": 45.81428571428571,
+            "temp_peak_c": 46.062,
+            "sustained_iters": 1718,
+            "sustained_elapsed_s": 3.001010719999954,
+            "sustained_mean_ms": 1.7468048428404854,
+            "throughput_hz": 572.4737964281669,
+            "energy_total_mj_per_tick": 10.40483605915998,
+            "power_delta_w": 0.32408228571428666,
+            "energy_delta_mj_per_tick": 0.5661085061645298
+          }
+        },
+        "128": {
+          "mean_ms": 1.7215336000030372,
+          "p50_ms": 1.7167039999321787,
+          "p95_ms": 1.775787200006107,
+          "p99_ms": 1.8597769600819447,
+          "max_ms": 1.8630399999892688,
+          "power": null
+        },
+        "512": {
+          "mean_ms": 1.7215336000030372,
+          "p50_ms": 1.7167039999321787,
+          "p95_ms": 1.775787200006107,
+          "p99_ms": 1.8597769600819447,
+          "max_ms": 1.8630399999892688,
+          "power": {
+            "available": true,
+            "source": "jetson_ina3221_sysfs",
+            "n_samples": 28,
+            "power_total_mean_w": 5.956496,
+            "power_total_std_w": 0.047915453540585316,
+            "power_total_max_w": 6.033664,
+            "power_core_mean_w": 1.506048,
+            "rails_mean_w": {
+              "VDD_IN": 5.956496,
+              "VDD_CPU_GPU_CV": 1.506048,
+              "VDD_SOC": 1.522038857142857,
+              "ch4": 10.68714285714286
+            },
+            "temp_mean_c": 45.81428571428571,
+            "temp_peak_c": 46.062,
+            "sustained_iters": 1718,
+            "sustained_elapsed_s": 3.001010719999954,
+            "sustained_mean_ms": 1.7468048428404854,
+            "throughput_hz": 572.4737964281669,
+            "energy_total_mj_per_tick": 10.40483605915998,
+            "power_delta_w": 0.32408228571428666,
+            "energy_delta_mj_per_tick": 0.5661085061645298
+          }
+        }
+      }
+    },
+    "GDN": {
+      "by_horizon": {
+        "32": {
+          "mean_ms": 0.4878506666642579,
+          "p50_ms": 0.47987199997123753,
+          "p95_ms": 0.5136351999624367,
+          "p99_ms": 0.7236227200553462,
+          "max_ms": 0.8727040000167108,
+          "power": {
+            "available": true,
+            "source": "jetson_ina3221_sysfs",
+            "n_samples": 28,
+            "power_total_mean_w": 8.03,
+            "power_total_std_w": 0.4673790506607794,
+            "power_total_max_w": 8.358656,
+            "power_core_mean_w": 3.461252571428571,
+            "rails_mean_w": {
+              "VDD_IN": 8.03,
+              "VDD_CPU_GPU_CV": 3.461252571428571,
+              "VDD_SOC": 1.5405851428571429,
+              "ch4": 21.142308571428572
+            },
+            "temp_mean_c": 46.96275000000001,
+            "temp_peak_c": 47.343,
+            "sustained_iters": 5737,
+            "sustained_elapsed_s": 3.000078656000028,
+            "sustained_mean_ms": 0.5229350977863043,
+            "throughput_hz": 1912.283195817632,
+            "energy_total_mj_per_tick": 4.1991688352240235,
+            "power_delta_w": 2.3975862857142864,
+            "energy_delta_mj_per_tick": 1.2537820187711026
+          }
+        },
+        "128": {
+          "mean_ms": 0.5356253333350954,
+          "p50_ms": 0.5258559999674617,
+          "p95_ms": 0.576134400017736,
+          "p99_ms": 0.7153737600469869,
+          "max_ms": 0.9988159999920754
+        },
+        "512": {
+          "mean_ms": 0.6603736000045046,
+          "p50_ms": 0.6552319999855172,
+          "p95_ms": 0.6930592000344404,
+          "p99_ms": 0.7026543999882051,
+          "max_ms": 0.7075839999970412,
+          "power": {
+            "available": true,
+            "source": "jetson_ina3221_sysfs",
+            "n_samples": 28,
+            "power_total_mean_w": 8.442706285714285,
+            "power_total_std_w": 0.03584981439965647,
+            "power_total_max_w": 8.480384,
+            "power_core_mean_w": 3.822336000000001,
+            "rails_mean_w": {
+              "VDD_IN": 8.442706285714285,
+              "VDD_CPU_GPU_CV": 3.822336000000001,
+              "VDD_SOC": 1.5770742857142857,
+              "ch4": 22.439748571428574
+            },
+            "temp_mean_c": 47.351071428571416,
+            "temp_peak_c": 47.593,
+            "sustained_iters": 4246,
+            "sustained_elapsed_s": 3.000622048000082,
+            "sustained_mean_ms": 0.7066938407913523,
+            "throughput_hz": 1415.0399257480508,
+            "energy_total_mj_per_tick": 5.966408531724721,
+            "power_delta_w": 2.8102925714285725,
+            "energy_delta_mj_per_tick": 1.9860164510502638
+          }
+        }
+      },
+      "params": 46849
+    },
+    "AnomalyTransformer": {
+      "by_horizon": {
+        "32": {
+          "mean_ms": 0.9063800000025898,
+          "p50_ms": 0.900128000012046,
+          "p95_ms": 0.9384255999862035,
+          "p99_ms": 0.9700112000439277,
+          "max_ms": 1.0514560000274287,
+          "power": {
+            "available": true,
+            "source": "jetson_ina3221_sysfs",
+            "n_samples": 28,
+            "power_total_mean_w": 8.183309714285713,
+            "power_total_std_w": 0.036054254917175496,
+            "power_total_max_w": 8.277504,
+            "power_core_mean_w": 3.7018720000000007,
+            "rails_mean_w": {
+              "VDD_IN": 8.183309714285713,
+              "VDD_CPU_GPU_CV": 3.7018720000000007,
+              "VDD_SOC": 1.5147679999999997,
+              "ch4": 21.324994285714286
+            },
+            "temp_mean_c": 47.44264285714286,
+            "temp_peak_c": 47.656,
+            "sustained_iters": 3047,
+            "sustained_elapsed_s": 3.000542848000009,
+            "sustained_mean_ms": 0.9847531499835934,
+            "throughput_hz": 1015.4829157100545,
+            "energy_total_mj_per_tick": 8.058540018434195,
+            "power_delta_w": 2.550896,
+            "energy_delta_mj_per_tick": 2.5120028712805484
+          }
+        },
+        "128": {
+          "mean_ms": 3.741484533325471,
+          "p50_ms": 3.7260160000300857,
+          "p95_ms": 3.8417631999891455,
+          "p99_ms": 4.131354879988295,
+          "max_ms": 4.63612800001556
+        },
+        "512": {
+          "mean_ms": 41.38507840000614,
+          "p50_ms": 38.952495999978964,
+          "p95_ms": 47.86369119996152,
+          "p99_ms": 49.11876383997651,
+          "max_ms": 49.51833600000555,
+          "power": {
+            "available": true,
+            "source": "jetson_ina3221_sysfs",
+            "n_samples": 28,
+            "power_total_mean_w": 8.590502857142857,
+            "power_total_std_w": 0.03937444135269372,
+            "power_total_max_w": 8.642688,
+            "power_core_mean_w": 3.7038811428571425,
+            "rails_mean_w": {
+              "VDD_IN": 8.590502857142857,
+              "VDD_CPU_GPU_CV": 3.7038811428571425,
+              "VDD_SOC": 1.6595451428571428,
+              "ch4": 22.981382857142858
+            },
+            "temp_mean_c": 47.81992857142857,
+            "temp_peak_c": 48.093,
+            "sustained_iters": 84,
+            "sustained_elapsed_s": 3.0029937280000922,
+            "sustained_mean_ms": 35.74992533333443,
+            "throughput_hz": 27.972086393913848,
+            "energy_total_mj_per_tick": 307.10983571865324,
+            "power_delta_w": 2.958089142857144,
+            "energy_delta_mj_per_tick": 105.75146598649015
+          }
+        }
+      },
+      "params": 71278
+    },
+    "SAITS": {
+      "by_horizon": {
+        "32": {
+          "mean_ms": 1.5453517333469335,
+          "p50_ms": 1.4790720000519286,
+          "p95_ms": 1.6021232000696273,
+          "p99_ms": 1.9363564799823514,
+          "max_ms": 7.5912320000952604,
+          "power": {
+            "available": true,
+            "source": "jetson_ina3221_sysfs",
+            "n_samples": 28,
+            "power_total_mean_w": 8.299241142857143,
+            "power_total_std_w": 0.03674655981343601,
+            "power_total_max_w": 8.358656,
+            "power_core_mean_w": 3.722898285714286,
+            "rails_mean_w": {
+              "VDD_IN": 8.299241142857143,
+              "VDD_CPU_GPU_CV": 3.722898285714286,
+              "VDD_SOC": 1.5423497142857145,
+              "ch4": 21.81328
+            },
+            "temp_mean_c": 47.94053571428571,
+            "temp_peak_c": 48.187,
+            "sustained_iters": 1862,
+            "sustained_elapsed_s": 3.0000732160000325,
+            "sustained_mean_ms": 1.6112101052631753,
+            "throughput_hz": 620.6515194594436,
+            "energy_total_mj_per_tick": 13.371821195387334,
+            "power_delta_w": 2.6668274285714304,
+            "energy_delta_mj_per_tick": 4.2968193019072976
+          }
+        },
+        "128": {
+          "mean_ms": 5.140819200008195,
+          "p50_ms": 5.1159199999801785,
+          "p95_ms": 5.291276800051037,
+          "p99_ms": 5.378057600033799,
+          "max_ms": 6.04390399996646
+        },
+        "512": {
+          "mean_ms": 43.150661599997875,
+          "p50_ms": 42.87068799993676,
+          "p95_ms": 44.05413120002777,
+          "p99_ms": 46.352980160055495,
+          "max_ms": 47.55584000008639,
+          "power": {
+            "available": true,
+            "source": "jetson_ina3221_sysfs",
+            "n_samples": 28,
+            "power_total_mean_w": 8.623346285714288,
+            "power_total_std_w": 0.025131416410053467,
+            "power_total_max_w": 8.683264,
+            "power_core_mean_w": 3.760219428571428,
+            "rails_mean_w": {
+              "VDD_IN": 8.623346285714288,
+              "VDD_CPU_GPU_CV": 3.760219428571428,
+              "VDD_SOC": 1.660992,
+              "ch4": 23.11113142857143
+            },
+            "temp_mean_c": 48.36124999999999,
+            "temp_peak_c": 48.562,
+            "sustained_iters": 66,
+            "sustained_elapsed_s": 3.0104692799999384,
+            "sustained_mean_ms": 45.61317090908997,
+            "throughput_hz": 21.92349227360372,
+            "energy_total_mj_per_tick": 393.33816793855203,
+            "power_delta_w": 2.9909325714285746,
+            "energy_delta_mj_per_tick": 136.42591855813552
+          }
+        }
+      },
+      "params": 146150
+    },
+    "TranAD": {
+      "by_horizon": {
+        "32": {
+          "mean_ms": 2.8333274666664465,
+          "p50_ms": 2.772991999961505,
+          "p95_ms": 2.9538815999671892,
+          "p99_ms": 4.295088000042145,
+          "max_ms": 5.742048000001887,
+          "power": {
+            "available": true,
+            "source": "jetson_ina3221_sysfs",
+            "n_samples": 28,
+            "power_total_mean_w": 8.239826285714285,
+            "power_total_std_w": 0.04047235742971244,
+            "power_total_max_w": 8.31808,
+            "power_core_mean_w": 3.726683428571428,
+            "rails_mean_w": {
+              "VDD_IN": 8.239826285714285,
+              "VDD_CPU_GPU_CV": 3.726683428571428,
+              "VDD_SOC": 1.5408457142857144,
+              "ch4": 21.603291428571428
+            },
+            "temp_mean_c": 48.47396428571428,
+            "temp_peak_c": 48.75,
+            "sustained_iters": 994,
+            "sustained_elapsed_s": 3.001670783999998,
+            "sustained_mean_ms": 3.0197895211267585,
+            "throughput_hz": 331.14890723472513,
+            "energy_total_mj_per_tick": 24.882541073504818,
+            "power_delta_w": 2.607412571428572,
+            "energy_delta_mj_per_tick": 7.873837160454178
+          }
+        },
+        "128": {
+          "mean_ms": 10.481878133341146,
+          "p50_ms": 10.458975999995346,
+          "p95_ms": 10.692577600059394,
+          "p99_ms": 11.082593279940056,
+          "max_ms": 11.30127999999786
+        },
+        "512": {
+          "mean_ms": 98.88781600000698,
+          "p50_ms": 98.46425599999975,
+          "p95_ms": 100.4869072000133,
+          "p99_ms": 105.68651904001058,
+          "max_ms": 106.54953599998862,
+          "power": {
+            "available": true,
+            "source": "jetson_ina3221_sysfs",
+            "n_samples": 28,
+            "power_total_mean_w": 8.432562285714287,
+            "power_total_std_w": 0.028801144648455273,
+            "power_total_max_w": 8.480384,
+            "power_core_mean_w": 3.559424000000001,
+            "rails_mean_w": {
+              "VDD_IN": 8.432562285714287,
+              "VDD_CPU_GPU_CV": 3.559424000000001,
+              "VDD_SOC": 1.6595451428571428,
+              "ch4": 22.052902857142858
+            },
+            "temp_mean_c": 48.74064285714285,
+            "temp_peak_c": 49.0,
+            "sustained_iters": 29,
+            "sustained_elapsed_s": 3.021673440000086,
+            "sustained_mean_ms": 104.19563586207192,
+            "throughput_hz": 9.597330941228108,
+            "energy_total_mj_per_tick": 878.6361893065267,
+            "power_delta_w": 2.800148571428574,
+            "energy_delta_mj_per_tick": 291.76326090827257
+          }
+        }
+      },
+      "params": 189036
+    },
+    "ModernTCN": {
+      "by_horizon": {
+        "32": {
+          "mean_ms": 14.09861280000276,
+          "p50_ms": 13.784543999918242,
+          "p95_ms": 15.083579199801989,
+          "p99_ms": 20.450731520095374,
+          "max_ms": 33.12444800008052,
+          "power": {
+            "available": true,
+            "source": "jetson_ina3221_sysfs",
+            "n_samples": 28,
+            "power_total_mean_w": 8.128242285714283,
+            "power_total_std_w": 0.018950001807118408,
+            "power_total_max_w": 8.155776,
+            "power_core_mean_w": 3.7256571428571426,
+            "rails_mean_w": {
+              "VDD_IN": 8.128242285714283,
+              "VDD_CPU_GPU_CV": 3.7256571428571426,
+              "VDD_SOC": 1.5071085714285712,
+              "ch4": 21.193199999999997
+            },
+            "temp_mean_c": 48.89921428571429,
+            "temp_peak_c": 49.156,
+            "sustained_iters": 202,
+            "sustained_elapsed_s": 3.003138399999898,
+            "sustained_mean_ms": 14.867021782177712,
+            "throughput_hz": 67.26296730114298,
+            "energy_total_mj_per_tick": 120.84275511253219,
+            "power_delta_w": 2.4958285714285697,
+            "energy_delta_mj_per_tick": 37.10553773601003
+          }
+        },
+        "128": {
+          "mean_ms": 20.0501463999899,
+          "p50_ms": 19.837967999933426,
+          "p95_ms": 20.877275199973155,
+          "p99_ms": 25.223885759921824,
+          "max_ms": 31.348479999905976
+        },
+        "512": {
+          "mean_ms": 44.38446239997802,
+          "p50_ms": 44.130527999982405,
+          "p95_ms": 45.70578719998366,
+          "p99_ms": 47.38245536003433,
+          "max_ms": 48.028831999999966,
+          "power": {
+            "available": true,
+            "source": "jetson_ina3221_sysfs",
+            "n_samples": 28,
+            "power_total_mean_w": 8.378944,
+            "power_total_std_w": 0.027647883597638374,
+            "power_total_max_w": 8.439808,
+            "power_core_mean_w": 3.7616639999999997,
+            "rails_mean_w": {
+              "VDD_IN": 8.378944,
+              "VDD_CPU_GPU_CV": 3.7616639999999997,
+              "VDD_SOC": 1.5799680000000003,
+              "ch4": 22.144011428571424
+            },
+            "temp_mean_c": 49.129107142857144,
+            "temp_peak_c": 49.406,
+            "sustained_iters": 64,
+            "sustained_elapsed_s": 3.0349686080000993,
+            "sustained_mean_ms": 47.42138450000155,
+            "throughput_hz": 21.08753277753768,
+            "energy_total_mj_per_tick": 397.341125127981,
+            "power_delta_w": 2.7465302857142877,
+            "energy_delta_mj_per_tick": 130.24426871975635
+          }
+        }
+      },
+      "params": 261182
+    },
+    "NaiveOnlineTTA": {
+      "by_horizon": {
+        "32": {
+          "params": 261182,
+          "per_tick_b1": {
+            "mean_ms": 72.35460480000516,
+            "p50_ms": 72.32966399988072,
+            "p95_ms": 76.25459840007807,
+            "p99_ms": 76.74484672007566,
+            "max_ms": 76.93504000008033,
+            "power": {
+              "available": true,
+              "source": "jetson_ina3221_sysfs",
+              "n_samples": 28,
+              "power_total_mean_w": 8.248521142857143,
+              "power_total_std_w": 0.03573246608349582,
+              "power_total_max_w": 8.31808,
+              "power_core_mean_w": 3.6865920000000005,
+              "rails_mean_w": {
+                "VDD_IN": 8.248521142857143,
+                "VDD_CPU_GPU_CV": 3.6865920000000005,
+                "VDD_SOC": 1.54128,
+                "ch4": 21.711771428571435
+              },
+              "temp_mean_c": 49.22174999999999,
+              "temp_peak_c": 49.531,
+              "sustained_iters": 39,
+              "sustained_elapsed_s": 3.0163225920000514,
+              "sustained_mean_ms": 77.34160492307824,
+              "throughput_hz": 12.929651524487648,
+              "energy_total_mj_per_tick": 637.953863430515,
+              "power_delta_w": 2.6161074285714303,
+              "energy_delta_mj_per_tick": 202.3339471769017
+            }
+          },
+          "amortized_chunk32": {
+            "mean_ms": 21.01443525000235,
+            "p50_ms": 21.025252000004713,
+            "p95_ms": 21.249362649999526,
+            "p99_ms": 21.290422129999982,
+            "max_ms": 21.300687000000096,
+            "chunk_raw_mean_ms": 672.4619280000752,
+            "power": {
+              "available": true,
+              "source": "jetson_ina3221_sysfs",
+              "n_samples": 33,
+              "power_total_mean_w": 8.395543272727272,
+              "power_total_std_w": 0.030566768621427914,
+              "power_total_max_w": 8.439808,
+              "power_core_mean_w": 3.7213944242424244,
+              "rails_mean_w": {
+                "VDD_IN": 8.395543272727272,
+                "VDD_CPU_GPU_CV": 3.7213944242424244,
+                "VDD_SOC": 1.579968,
+                "ch4": 22.297881212121215
+              },
+              "temp_mean_c": 49.565939393939395,
+              "temp_peak_c": 49.781,
+              "sustained_iters": 5,
+              "sustained_elapsed_s": 3.5967040959999395,
+              "sustained_mean_ms": 719.3408191999879,
+              "throughput_hz": 1.3901616220140909,
+              "energy_total_mj_per_tick": 188.72678048226823,
+              "power_delta_w": 2.763129558441559,
+              "energy_delta_mj_per_tick": 62.11349625390787
+            }
+          }
+        },
+        "512": {
+          "params": 261182,
+          "per_tick_b1": {
+            "mean_ms": 216.87962880002183,
+            "p50_ms": 216.11219200008236,
+            "p95_ms": 220.5081600000085,
+            "p99_ms": 220.75330559991926,
+            "max_ms": 220.81459199989695,
+            "power": {
+              "available": true,
+              "source": "jetson_ina3221_sysfs",
+              "n_samples": 30,
+              "power_total_mean_w": 8.415462400000001,
+              "power_total_std_w": 0.045183521357238486,
+              "power_total_max_w": 8.480384,
+              "power_core_mean_w": 3.7218048,
+              "rails_mean_w": {
+                "VDD_IN": 8.415462400000001,
+                "VDD_CPU_GPU_CV": 3.7218048,
+                "VDD_SOC": 1.5801344,
+                "ch4": 22.415744
+              },
+              "temp_mean_c": 49.71013333333333,
+              "temp_peak_c": 50.0,
+              "sustained_iters": 14,
+              "sustained_elapsed_s": 3.2248294720000104,
+              "sustained_mean_ms": 230.344962285715,
+              "throughput_hz": 4.341314826584404,
+              "energy_total_mj_per_tick": 1938.4593691448529,
+              "power_delta_w": 2.783048685714288,
+              "energy_delta_mj_per_tick": 641.0612445501664
+            }
+          },
+          "amortized_chunk32": {
+            "mean_ms": 168.44705639999944,
+            "p50_ms": 168.56668799999852,
+            "p95_ms": 169.73587099999605,
+            "p99_ms": 169.9556413999963,
+            "max_ms": 170.01058399999636,
+            "chunk_raw_mean_ms": 5390.305804799982,
+            "power": {
+              "available": true,
+              "source": "jetson_ina3221_sysfs",
+              "n_samples": 50,
+              "power_total_mean_w": 8.59318528,
+              "power_total_std_w": 0.08522505612202062,
+              "power_total_max_w": 8.804992,
+              "power_core_mean_w": 3.76109056,
+              "rails_mean_w": {
+                "VDD_IN": 8.59318528,
+                "VDD_CPU_GPU_CV": 3.76109056,
+                "VDD_SOC": 1.6261516799999998,
+                "ch4": 23.391865600000003
+              },
+              "temp_mean_c": 50.44602,
+              "temp_peak_c": 50.75,
+              "sustained_iters": 1,
+              "sustained_elapsed_s": 5.455920320000132,
+              "sustained_mean_ms": 5455.920320000132,
+              "throughput_hz": 0.18328713422265958,
+              "energy_total_mj_per_tick": 1465.1166932086883,
+              "power_delta_w": 2.9607715657142872,
+              "energy_delta_mj_per_tick": 504.8041796330996
+            }
+          }
+        }
+      },
+      "params": 261182
+    },
+    "CLAF": {
+      "by_horizon": {
+        "32": {
+          "mean_ms": 1.444023308310231,
+          "p50_ms": 1.4373424999121198,
+          "p95_ms": 1.4807024000674573,
+          "p99_ms": 1.489734850183595,
+          "max_ms": 1.6163230002348428,
+          "power": {
+            "available": true,
+            "source": "jetson_ina3221_sysfs",
+            "n_samples": 28,
+            "power_total_mean_w": 5.876415999999998,
+            "power_total_std_w": 0.014265828261969198,
+            "power_total_max_w": 5.91136,
+            "power_core_mean_w": 1.539483428571428,
+            "rails_mean_w": {
+              "VDD_IN": 5.876415999999998,
+              "VDD_CPU_GPU_CV": 1.539483428571428,
+              "VDD_SOC": 1.4676479999999994,
+              "ch4": 10.450754285714286
+            },
+            "temp_mean_c": 45.763071428571415,
+            "temp_peak_c": 46.031,
+            "sustained_iters": 2057,
+            "sustained_elapsed_s": 3.0010157400001845,
+            "sustained_mean_ms": 1.458928410306361,
+            "throughput_hz": 685.4345922223898,
+            "energy_total_mj_per_tick": 8.573270253178862,
+            "power_delta_w": 0.5966171428571387,
+            "energy_delta_mj_per_tick": 0.8704216997900884
+          }
+        },
+        "128": {
+          "mean_ms": 5.69378961666492,
+          "p50_ms": 5.68608999992648,
+          "p95_ms": 5.810307399951853,
+          "p99_ms": 5.8528763997674105,
+          "max_ms": 5.873565999991115
+        },
+        "512": {
+          "mean_ms": 58.65144894999048,
+          "p50_ms": 58.67199749968677,
+          "p95_ms": 58.85724175016094,
+          "p99_ms": 58.88005293003971,
+          "max_ms": 58.886804999929154,
+          "power": {
+            "available": true,
+            "source": "jetson_ina3221_sysfs",
+            "n_samples": 28,
+            "power_total_mean_w": 6.195279999999997,
+            "power_total_std_w": 0.007565597927460839,
+            "power_total_max_w": 6.196736,
+            "power_core_mean_w": 1.5583817142857146,
+            "rails_mean_w": {
+              "VDD_IN": 6.195279999999997,
+              "VDD_CPU_GPU_CV": 1.5583817142857146,
+              "VDD_SOC": 1.5874560000000006,
+              "ch4": 11.591954285714284
+            },
+            "temp_mean_c": 45.886892857142854,
+            "temp_peak_c": 46.156,
+            "sustained_iters": 51,
+            "sustained_elapsed_s": 3.0134576780001225,
+            "sustained_mean_ms": 59.08740545098279,
+            "throughput_hz": 16.9240803918793,
+            "energy_total_mj_per_tick": 366.06302124236447,
+            "power_delta_w": 0.9154811428571374,
+            "energy_delta_mj_per_tick": 54.09340547072878
+          }
+        }
+      },
+      "params": 110910,
+      "jit_traced": true
+    },
+    "MambaDiff": {
+      "by_horizon": {
+        "32": {
+          "mean_ms": 5.339568108354342,
+          "p50_ms": 5.331379999915953,
+          "p95_ms": 5.439101350361852,
+          "p99_ms": 5.514713730181029,
+          "max_ms": 5.536985000162531,
+          "power": {
+            "available": true,
+            "source": "jetson_ina3221_sysfs",
+            "n_samples": 28,
+            "power_total_mean_w": 5.842928,
+            "power_total_std_w": 0.019039670585385624,
+            "power_total_max_w": 5.870592,
+            "power_core_mean_w": 1.535725714285714,
+            "rails_mean_w": {
+              "VDD_IN": 5.842928,
+              "VDD_CPU_GPU_CV": 1.535725714285714,
+              "VDD_SOC": 1.4676479999999994,
+              "ch4": 10.336525714285713
+            },
+            "temp_mean_c": 45.94271428571428,
+            "temp_peak_c": 46.218,
+            "sustained_iters": 556,
+            "sustained_elapsed_s": 3.00037851199977,
+            "sustained_mean_ms": 5.396364230215414,
+            "throughput_hz": 185.30995265308133,
+            "energy_total_mj_per_tick": 31.530567658924088,
+            "power_delta_w": 0.5631291428571403,
+            "energy_delta_mj_per_tick": 3.038849963506138
+          }
+        },
+        "128": {
+          "mean_ms": 10.342525233340893,
+          "p50_ms": 10.333666499946048,
+          "p95_ms": 10.465320200228234,
+          "p99_ms": 10.49604215974341,
+          "max_ms": 10.604744000374922
+        },
+        "512": {
+          "mean_ms": 31.070619249965148,
+          "p50_ms": 31.0970364998866,
+          "p95_ms": 31.233652449782312,
+          "p99_ms": 31.239612119625235,
+          "max_ms": 31.240622999575862,
+          "power": {
+            "available": true,
+            "source": "jetson_ina3221_sysfs",
+            "n_samples": 28,
+            "power_total_mean_w": 5.908448,
+            "power_total_std_w": 0.018645897779404414,
+            "power_total_max_w": 5.952128,
+            "power_core_mean_w": 1.5612891428571427,
+            "rails_mean_w": {
+              "VDD_IN": 5.908448,
+              "VDD_CPU_GPU_CV": 1.5612891428571427,
+              "VDD_SOC": 1.5084159999999993,
+              "ch4": 10.614902857142857
+            },
+            "temp_mean_c": 46.00982142857142,
+            "temp_peak_c": 46.218,
+            "sustained_iters": 97,
+            "sustained_elapsed_s": 3.0277546519996577,
+            "sustained_mean_ms": 31.213965484532554,
+            "throughput_hz": 32.03694194175776,
+            "energy_total_mj_per_tick": 184.4260919391554,
+            "power_delta_w": 0.6286491428571406,
+            "energy_delta_mj_per_tick": 19.62263264702376
+          }
+        }
+      },
+      "params": 210732,
+      "jit_traced": true
+    },
+    "DyEdgeGAT": {
+      "by_horizon": {
+        "32": {
+          "mean_ms": 5.274660599991421,
+          "p50_ms": 5.269765000321058,
+          "p95_ms": 5.364770200230851,
+          "p99_ms": 5.392961880052098,
+          "max_ms": 5.409240000062709,
+          "power": {
+            "available": true,
+            "source": "jetson_ina3221_sysfs",
+            "n_samples": 28,
+            "power_total_mean_w": 5.876415999999998,
+            "power_total_std_w": 0.0142658282619692,
+            "power_total_max_w": 5.91136,
+            "power_core_mean_w": 1.5467519999999997,
+            "rails_mean_w": {
+              "VDD_IN": 5.876415999999998,
+              "VDD_CPU_GPU_CV": 1.5467519999999997,
+              "VDD_SOC": 1.5084159999999993,
+              "ch4": 10.515954285714285
+            },
+            "temp_mean_c": 46.0365,
+            "temp_peak_c": 46.281,
+            "sustained_iters": 565,
+            "sustained_elapsed_s": 3.002909662000093,
+            "sustained_mean_ms": 5.314884357522288,
+            "throughput_hz": 188.1508482088938,
+            "energy_total_mj_per_tick": 31.232471476693686,
+            "power_delta_w": 0.5966171428571387,
+            "energy_delta_mj_per_tick": 3.170951120001047
+          }
+        },
+        "128": {
+          "mean_ms": 11.223279191627475,
+          "p50_ms": 11.19461749999573,
+          "p95_ms": 11.37366520008527,
+          "p99_ms": 11.70376979016055,
+          "max_ms": 12.095149999822752
+        },
+        "512": {
+          "mean_ms": 35.719989125038865,
+          "p50_ms": 35.713071000145646,
+          "p95_ms": 35.910692049992576,
+          "p99_ms": 35.950580010139674,
+          "max_ms": 35.96986200000174,
+          "power": {
+            "available": true,
+            "source": "jetson_ina3221_sysfs",
+            "n_samples": 28,
+            "power_total_mean_w": 6.0802559999999986,
+            "power_total_std_w": 0.0142658282619692,
+            "power_total_max_w": 6.1152,
+            "power_core_mean_w": 1.5467519999999997,
+            "rails_mean_w": {
+              "VDD_IN": 6.0802559999999986,
+              "VDD_CPU_GPU_CV": 1.5467519999999997,
+              "VDD_SOC": 1.5467519999999997,
+              "ch4": 11.087908571428574
+            },
+            "temp_mean_c": 46.11582142857143,
+            "temp_peak_c": 46.375,
+            "sustained_iters": 84,
+            "sustained_elapsed_s": 3.0069997789996705,
+            "sustained_mean_ms": 35.79761641666274,
+            "throughput_hz": 27.934820809313138,
+            "energy_total_mj_per_tick": 217.6586720031121,
+            "power_delta_w": 0.8004571428571392,
+            "energy_delta_mj_per_tick": 28.654457757977678
+          }
+        }
+      },
+      "params": 635041,
+      "jit_traced": true
+    },
+    "CATCH": {
+      "by_horizon": {
+        "32": {
+          "mean_ms": 11.44120369998897,
+          "p50_ms": 11.425569499806443,
+          "p95_ms": 11.574129800055744,
+          "p99_ms": 11.647660440144136,
+          "max_ms": 11.734632999832684,
+          "power": {
+            "available": true,
+            "source": "jetson_ina3221_sysfs",
+            "n_samples": 28,
+            "power_total_mean_w": 6.046034285714285,
+            "power_total_std_w": 0.2061491403853837,
+            "power_total_max_w": 6.553344,
+            "power_core_mean_w": 1.6599154285714284,
+            "rails_mean_w": {
+              "VDD_IN": 6.046034285714285,
+              "VDD_CPU_GPU_CV": 1.6599154285714284,
+              "VDD_SOC": 1.5162079999999996,
+              "ch4": 11.094571428571427
+            },
+            "temp_mean_c": 46.22960714285714,
+            "temp_peak_c": 46.625,
+            "sustained_iters": 259,
+            "sustained_elapsed_s": 3.007296223999674,
+            "sustained_mean_ms": 11.611182332045074,
+            "throughput_hz": 86.12387364206263,
+            "energy_total_mj_per_tick": 70.20160647722446,
+            "power_delta_w": 0.7662354285714255,
+            "energy_delta_mj_per_tick": 8.89689927041552
+          }
+        },
+        "128": {
+          "mean_ms": 37.73452312502741,
+          "p50_ms": 37.70135499985372,
+          "p95_ms": 37.950753000200166,
+          "p99_ms": 38.06372280985215,
+          "max_ms": 38.91874100008863
+        },
+        "512": {
+          "mean_ms": 151.06278154999018,
+          "p50_ms": 150.99998049981878,
+          "p95_ms": 151.4036974497003,
+          "p99_ms": 151.71596958016835,
+          "max_ms": 151.8561270004284,
+          "power": {
+            "available": true,
+            "source": "jetson_ina3221_sysfs",
+            "n_samples": 28,
+            "power_total_mean_w": 6.134128,
+            "power_total_std_w": 0.020331933503727535,
+            "power_total_max_w": 6.155968,
+            "power_core_mean_w": 1.5641965714285715,
+            "rails_mean_w": {
+              "VDD_IN": 6.134128,
+              "VDD_CPU_GPU_CV": 1.5641965714285715,
+              "VDD_SOC": 1.5467519999999997,
+              "ch4": 11.329142857142855
+            },
+            "temp_mean_c": 46.323321428571425,
+            "temp_peak_c": 46.625,
+            "sustained_iters": 20,
+            "sustained_elapsed_s": 3.0299188949998097,
+            "sustained_mean_ms": 151.49594474999049,
+            "throughput_hz": 6.600836752761086,
+            "energy_total_mj_per_tick": 929.2955165773695,
+            "power_delta_w": 0.8543291428571402,
+            "energy_delta_mj_per_tick": 129.42740062459205
+          }
+        }
+      },
+      "params": 309224,
+      "jit_traced": true
+    },
+    "ModAAKR": {
+      "by_horizon": {
+        "32": {
+          "mean_ms": 0.6039641833429717,
+          "p50_ms": 0.598365999849193,
+          "p95_ms": 0.6335532001912725,
+          "p99_ms": 0.6425106800179492,
+          "max_ms": 0.7788990001245111,
+          "power": {
+            "available": true,
+            "source": "jetson_ina3221_sysfs",
+            "n_samples": 28,
+            "power_total_mean_w": 6.119567999999999,
+            "power_total_std_w": 0.07089688467062577,
+            "power_total_max_w": 6.359808,
+            "power_core_mean_w": 1.6165302857142858,
+            "rails_mean_w": {
+              "VDD_IN": 6.119567999999999,
+              "VDD_CPU_GPU_CV": 1.6165302857142858,
+              "VDD_SOC": 1.554020571428571,
+              "ch4": 11.326651428571427
+            },
+            "temp_mean_c": 46.37907142857142,
+            "temp_peak_c": 46.593,
+            "sustained_iters": 4896,
+            "sustained_elapsed_s": 3.0005594230001407,
+            "sustained_mean_ms": 0.6128593592729046,
+            "throughput_hz": 1631.695730626352,
+            "energy_total_mj_per_tick": 3.7504345235069696,
+            "power_delta_w": 0.8397691428571399,
+            "energy_delta_mj_per_tick": 0.5146603788285831
+          }
+        },
+        "128": {
+          "mean_ms": 0.5932603416908933,
+          "p50_ms": 0.5859175000750838,
+          "p95_ms": 0.6302390001110325,
+          "p99_ms": 0.6430351599965434,
+          "max_ms": 0.7489140002689965
+        },
+        "512": {
+          "mean_ms": 0.5838161499696071,
+          "p50_ms": 0.5775494998943032,
+          "p95_ms": 0.6251397499227096,
+          "p99_ms": 0.6334434098653219,
+          "max_ms": 0.6367510000018228,
+          "power": {
+            "available": true,
+            "source": "jetson_ina3221_sysfs",
+            "n_samples": 28,
+            "power_total_mean_w": 6.107919999999997,
+            "power_total_std_w": 0.11533689088925539,
+            "power_total_max_w": 6.482112,
+            "power_core_mean_w": 1.622345142857143,
+            "rails_mean_w": {
+              "VDD_IN": 6.107919999999997,
+              "VDD_CPU_GPU_CV": 1.622345142857143,
+              "VDD_SOC": 1.5336685714285714,
+              "ch4": 11.263885714285715
+            },
+            "temp_mean_c": 46.390249999999995,
+            "temp_peak_c": 46.625,
+            "sustained_iters": 5054,
+            "sustained_elapsed_s": 3.000221436999709,
+            "sustained_mean_ms": 0.5936330504550276,
+            "throughput_hz": 1684.5423266671,
+            "energy_total_mj_per_tick": 3.62586318153527,
+            "power_delta_w": 0.828121142857138,
+            "energy_delta_mj_per_tick": 0.4916000801805865
+          }
+        }
+      },
+      "params": 0,
+      "jit_traced": true
+    }
+  },
+  "cross_topology_l512_cpu": {
+    "batadal": {
+      "n_channels": 43,
+      "models": {
+        "SubPCA": {
+          "mean_ms": 0.023334080002920626,
+          "p50_ms": 0.023135999981604982,
+          "p95_ms": 0.02358400001867267,
+          "p99_ms": 0.02736576010420321,
+          "max_ms": 0.0500159999319294
+        },
+        "AstuteEdit_Nominal": {
+          "mean_ms": 1.101893999987169,
+          "p50_ms": 1.0933919999160935,
+          "p95_ms": 1.153116799991949,
+          "p99_ms": 1.177207680016181,
+          "max_ms": 1.1998079999102629
+        },
+        "AstuteEdit_WCET": {
+          "mean_ms": 1.520039199999701,
+          "p50_ms": 1.5153119999240516,
+          "p95_ms": 1.565764800022862,
+          "p99_ms": 1.5819539201106634,
+          "max_ms": 1.5967679998993844
+        },
+        "GDN": {
+          "mean_ms": 0.3989226666741767,
+          "p50_ms": 0.39614399997844885,
+          "p95_ms": 0.42506080006887714,
+          "p99_ms": 0.4548534399373239,
+          "max_ms": 0.46623999992334575
+        },
+        "AnomalyTransformer": {
+          "mean_ms": 33.750329600017416,
+          "p50_ms": 33.41284800001176,
+          "p95_ms": 35.076627199987335,
+          "p99_ms": 38.931365440007546,
+          "max_ms": 40.24473599997691
+        },
+        "SAITS": {
+          "mean_ms": 38.04577173332291,
+          "p50_ms": 37.73044799993386,
+          "p95_ms": 38.474215999974604,
+          "p99_ms": 43.407329279916674,
+          "max_ms": 45.37676799986912
+        },
+        "TranAD": {
+          "mean_ms": 86.24238080000548,
+          "p50_ms": 85.79926400000204,
+          "p95_ms": 88.20455680007626,
+          "p99_ms": 94.19160640002019,
+          "max_ms": 96.43523199997617
+        },
+        "ModernTCN": {
+          "mean_ms": 27.093303466669266,
+          "p50_ms": 27.003487999991194,
+          "p95_ms": 27.27876959997957,
+          "p99_ms": 29.436313599994723,
+          "max_ms": 30.28803200004404
+        },
+        "NaiveOnlineTTA_B1": {
+          "mean_ms": 136.14018346665944,
+          "p50_ms": 136.19315200003257,
+          "p95_ms": 136.91241600004105,
+          "p99_ms": 137.14931840003374,
+          "max_ms": 137.2085440000319
+        },
+        "NaiveOnlineTTA_Chunk32": {
+          "mean_ms": 102.32670500000154,
+          "p50_ms": 102.28077600000063,
+          "p95_ms": 102.61000400000313,
+          "p99_ms": 102.66552960000382,
+          "max_ms": 102.679411000004,
+          "chunk_raw_mean_ms": 3274.4545600000492
+        }
+      }
+    },
+    "lead1": {
+      "n_channels": 84,
+      "models": {
+        "SubPCA": {
+          "mean_ms": 0.054829759997119254,
+          "p50_ms": 0.02960000006169139,
+          "p95_ms": 0.03031040012047015,
+          "p99_ms": 0.03973920009684656,
+          "max_ms": 7.536512000115181
+        },
+        "AstuteEdit_Nominal": {
+          "mean_ms": 1.202104400002213,
+          "p50_ms": 1.190063999956692,
+          "p95_ms": 1.2539248000507541,
+          "p99_ms": 1.356114559955583,
+          "max_ms": 1.6998720000174217
+        },
+        "AstuteEdit_WCET": {
+          "mean_ms": 1.7066971999867064,
+          "p50_ms": 1.7027200000256926,
+          "p95_ms": 1.7597248000697618,
+          "p99_ms": 1.780380479924588,
+          "max_ms": 1.8033599999398575
+        },
+        "GDN": {
+          "mean_ms": 0.6483477333176779,
+          "p50_ms": 0.6430079999972804,
+          "p95_ms": 0.6892575999358996,
+          "p99_ms": 0.702342400006728,
+          "max_ms": 0.706239999999525
+        },
+        "AnomalyTransformer": {
+          "mean_ms": 33.45241173331033,
+          "p50_ms": 33.43721600003846,
+          "p95_ms": 33.725686399918686,
+          "p99_ms": 34.16988384005208,
+          "max_ms": 34.34617600009915
+        },
+        "SAITS": {
+          "mean_ms": 38.67641493334304,
+          "p50_ms": 38.63607999994656,
+          "p95_ms": 38.99892160004583,
+          "p99_ms": 39.318501120101246,
+          "max_ms": 39.42982400008077
+        },
+        "TranAD": {
+          "mean_ms": 87.03945493332412,
+          "p50_ms": 86.03355199988982,
+          "p95_ms": 91.38929279999955,
+          "p99_ms": 100.25828895990573,
+          "max_ms": 103.33779199982018
+        },
+        "ModernTCN": {
+          "mean_ms": 43.298855466696295,
+          "p50_ms": 43.01220800005012,
+          "p95_ms": 43.54435520017432,
+          "p99_ms": 49.04589696010135,
+          "max_ms": 51.23382400006449
+        },
+        "NaiveOnlineTTA_B1": {
+          "mean_ms": 210.57438933332074,
+          "p50_ms": 209.9844159999975,
+          "p95_ms": 213.28884480008128,
+          "p99_ms": 218.31536895999307,
+          "max_ms": 219.571999999971
+        },
+        "NaiveOnlineTTA_Chunk32": {
+          "mean_ms": 162.50544199999837,
+          "p50_ms": 162.55185299999653,
+          "p95_ms": 162.96926099999922,
+          "p99_ms": 162.9980977999989,
+          "max_ms": 163.00530699999882,
+          "chunk_raw_mean_ms": 5200.174143999948
+        }
+      }
+    },
+    "skab": {
+      "n_channels": 8,
+      "models": {
+        "SubPCA": {
+          "mean_ms": 0.021565866673730245,
+          "p50_ms": 0.02128000005541253,
+          "p95_ms": 0.0216015998603325,
+          "p99_ms": 0.024556800096888754,
+          "max_ms": 0.07267199998750584
+        },
+        "AstuteEdit_Nominal": {
+          "mean_ms": 1.0229611999847066,
+          "p50_ms": 1.0122080000201095,
+          "p95_ms": 1.0862016000260155,
+          "p99_ms": 1.1231583999688148,
+          "max_ms": 1.1982399998942128
+        },
+        "AstuteEdit_WCET": {
+          "mean_ms": 1.3606619999961822,
+          "p50_ms": 1.3441439999724025,
+          "p95_ms": 1.415496000015537,
+          "p99_ms": 1.5787526399662937,
+          "max_ms": 1.9367679999504617
+        },
+        "GDN": {
+          "mean_ms": 0.2324298666735558,
+          "p50_ms": 0.23023999995075428,
+          "p95_ms": 0.257879999958277,
+          "p99_ms": 0.26568192004106095,
+          "max_ms": 0.26601600006870285
+        },
+        "AnomalyTransformer": {
+          "mean_ms": 24.63117653334545,
+          "p50_ms": 24.619199999960983,
+          "p95_ms": 24.829841599989777,
+          "p99_ms": 25.180859840136236,
+          "max_ms": 25.306112000180292
+        },
+        "SAITS": {
+          "mean_ms": 37.07607146666305,
+          "p50_ms": 37.01019199991151,
+          "p95_ms": 37.53909279994332,
+          "p99_ms": 37.71494112002529,
+          "max_ms": 37.78380800008563
+        },
+        "TranAD": {
+          "mean_ms": 85.93068479999602,
+          "p50_ms": 85.54172800006654,
+          "p95_ms": 88.1235616000481,
+          "p99_ms": 91.18419263998248,
+          "max_ms": 92.28723199998967
+        },
+        "ModernTCN": {
+          "mean_ms": 15.639723733321867,
+          "p50_ms": 15.624895999849286,
+          "p95_ms": 15.734489599935841,
+          "p99_ms": 15.79267231993299,
+          "max_ms": 15.811519999942902
+        },
+        "NaiveOnlineTTA_B1": {
+          "mean_ms": 82.90169599999899,
+          "p50_ms": 82.95395200002531,
+          "p95_ms": 83.17758079999749,
+          "p99_ms": 83.20836735999819,
+          "max_ms": 83.21606399999837
+        },
+        "NaiveOnlineTTA_Chunk32": {
+          "mean_ms": 60.974447400001,
+          "p50_ms": 60.96729200000084,
+          "p95_ms": 61.08736739999756,
+          "p99_ms": 61.092288679996614,
+          "max_ms": 61.09351899999638,
+          "chunk_raw_mean_ms": 1951.182316800032
+        }
+      }
+    }
+  },
+  "hai23_all_methods_cuda": {
+    "AstuteEdit_Nominal": {
+      "32": {
+        "mean_ms": 3.7107744000005973,
+        "p50_ms": 3.710863999913272,
+        "p95_ms": 3.7871456001312254,
+        "p99_ms": 3.8119785599610623,
+        "max_ms": 3.838527999960206,
+        "power": {
+          "available": true,
+          "source": "jetson_ina3221_sysfs",
+          "n_samples": 28,
+          "power_total_mean_w": 6.135583999999999,
+          "power_total_std_w": 0.02555269629608581,
+          "power_total_max_w": 6.196736,
+          "power_core_mean_w": 1.5860022857142864,
+          "rails_mean_w": {
+            "VDD_IN": 6.135583999999999,
+            "VDD_CPU_GPU_CV": 1.5860022857142864,
+            "VDD_SOC": 1.5467519999999997,
+            "ch4": 11.285771428571431
+          },
+          "temp_mean_c": 48.449285714285715,
+          "temp_peak_c": 48.687,
+          "sustained_iters": 799,
+          "sustained_elapsed_s": 3.000523135999856,
+          "sustained_mean_ms": 3.755348105131234,
+          "throughput_hz": 266.2868985790211,
+          "energy_total_mj_per_tick": 23.041253748273512,
+          "power_delta_w": 0.5031702857142859,
+          "energy_delta_mj_per_tick": 1.8895795790154852
+        }
+      },
+      "512": {
+        "mean_ms": 3.7107744000005973,
+        "p50_ms": 3.710863999913272,
+        "p95_ms": 3.7871456001312254,
+        "p99_ms": 3.8119785599610623,
+        "max_ms": 3.838527999960206,
+        "power": {
+          "available": true,
+          "source": "jetson_ina3221_sysfs",
+          "n_samples": 28,
+          "power_total_mean_w": 6.135583999999999,
+          "power_total_std_w": 0.02555269629608581,
+          "power_total_max_w": 6.196736,
+          "power_core_mean_w": 1.5860022857142864,
+          "rails_mean_w": {
+            "VDD_IN": 6.135583999999999,
+            "VDD_CPU_GPU_CV": 1.5860022857142864,
+            "VDD_SOC": 1.5467519999999997,
+            "ch4": 11.285771428571431
+          },
+          "temp_mean_c": 48.449285714285715,
+          "temp_peak_c": 48.687,
+          "sustained_iters": 799,
+          "sustained_elapsed_s": 3.000523135999856,
+          "sustained_mean_ms": 3.755348105131234,
+          "throughput_hz": 266.2868985790211,
+          "energy_total_mj_per_tick": 23.041253748273512,
+          "power_delta_w": 0.5031702857142859,
+          "energy_delta_mj_per_tick": 1.8895795790154852
+        }
+      }
+    },
+    "AstuteEdit_WCET": {
+      "32": {
+        "mean_ms": 5.013638666677404,
+        "p50_ms": 5.015616000036971,
+        "p95_ms": 5.116892800003825,
+        "p99_ms": 5.1369433598597425,
+        "max_ms": 5.191232000015589,
+        "power": {
+          "available": true,
+          "source": "jetson_ina3221_sysfs",
+          "n_samples": 28,
+          "power_total_mean_w": 6.139951999999999,
+          "power_total_std_w": 0.025176593574191036,
+          "power_total_max_w": 6.196736,
+          "power_core_mean_w": 1.5874560000000006,
+          "rails_mean_w": {
+            "VDD_IN": 6.139951999999999,
+            "VDD_CPU_GPU_CV": 1.5874560000000006,
+            "VDD_SOC": 1.5467519999999997,
+            "ch4": 11.343451428571429
+          },
+          "temp_mean_c": 48.36460714285713,
+          "temp_peak_c": 48.562,
+          "sustained_iters": 598,
+          "sustained_elapsed_s": 3.004317343999901,
+          "sustained_mean_ms": 5.023942046822577,
+          "throughput_hz": 199.0468820460332,
+          "energy_total_mj_per_tick": 30.84676301827237,
+          "power_delta_w": 0.5075382857142863,
+          "energy_delta_mj_per_tick": 2.5498429339722533
+        }
+      },
+      "512": {
+        "mean_ms": 5.013638666677404,
+        "p50_ms": 5.015616000036971,
+        "p95_ms": 5.116892800003825,
+        "p99_ms": 5.1369433598597425,
+        "max_ms": 5.191232000015589,
+        "power": {
+          "available": true,
+          "source": "jetson_ina3221_sysfs",
+          "n_samples": 28,
+          "power_total_mean_w": 6.139951999999999,
+          "power_total_std_w": 0.025176593574191036,
+          "power_total_max_w": 6.196736,
+          "power_core_mean_w": 1.5874560000000006,
+          "rails_mean_w": {
+            "VDD_IN": 6.139951999999999,
+            "VDD_CPU_GPU_CV": 1.5874560000000006,
+            "VDD_SOC": 1.5467519999999997,
+            "ch4": 11.343451428571429
+          },
+          "temp_mean_c": 48.36460714285713,
+          "temp_peak_c": 48.562,
+          "sustained_iters": 598,
+          "sustained_elapsed_s": 3.004317343999901,
+          "sustained_mean_ms": 5.023942046822577,
+          "throughput_hz": 199.0468820460332,
+          "energy_total_mj_per_tick": 30.84676301827237,
+          "power_delta_w": 0.5075382857142863,
+          "energy_delta_mj_per_tick": 2.5498429339722533
+        }
+      }
+    },
+    "GDN": {
+      "32": {
+        "mean_ms": 0.786870133327966,
+        "p50_ms": 0.784015999897747,
+        "p95_ms": 0.8164287999875341,
+        "p99_ms": 0.8475337600611965,
+        "max_ms": 0.8622079999440757,
+        "power": {
+          "available": true,
+          "source": "jetson_ina3221_sysfs",
+          "n_samples": 28,
+          "power_total_mean_w": 6.187999999999998,
+          "power_total_std_w": 0.03332936339026002,
+          "power_total_max_w": 6.237504,
+          "power_core_mean_w": 1.6514194285714283,
+          "rails_mean_w": {
+            "VDD_IN": 6.187999999999998,
+            "VDD_CPU_GPU_CV": 1.6514194285714283,
+            "VDD_SOC": 1.546838857142857,
+            "ch4": 11.66133714285714
+          },
+          "temp_mean_c": 48.26749999999999,
+          "temp_peak_c": 48.531,
+          "sustained_iters": 3887,
+          "sustained_elapsed_s": 3.0004506239999955,
+          "sustained_mean_ms": 0.7719193784409559,
+          "throughput_hz": 1295.4720763970172,
+          "energy_total_mj_per_tick": 4.776637113792634,
+          "power_delta_w": 0.555586285714285,
+          "energy_delta_mj_per_tick": 0.42886782033889026
+        }
+      },
+      "512": {
+        "mean_ms": 0.8248653333282618,
+        "p50_ms": 0.8246399999052301,
+        "p95_ms": 0.8678336000457421,
+        "p99_ms": 0.8912112000098205,
+        "max_ms": 0.8967679998477252,
+        "power": {
+          "available": true,
+          "source": "jetson_ina3221_sysfs",
+          "n_samples": 28,
+          "power_total_mean_w": 6.243327999999998,
+          "power_total_std_w": 0.05631539981212971,
+          "power_total_max_w": 6.31904,
+          "power_core_mean_w": 1.7386422857142858,
+          "rails_mean_w": {
+            "VDD_IN": 6.243327999999998,
+            "VDD_CPU_GPU_CV": 1.7386422857142858,
+            "VDD_SOC": 1.546838857142857,
+            "ch4": 12.081691428571428
+          },
+          "temp_mean_c": 48.19267857142857,
+          "temp_peak_c": 48.437,
+          "sustained_iters": 3671,
+          "sustained_elapsed_s": 3.000632479999922,
+          "sustained_mean_ms": 0.8173883083628226,
+          "throughput_hz": 1223.408739480183,
+          "energy_total_mj_per_tick": 5.103223312474243,
+          "power_delta_w": 0.6109142857142853,
+          "energy_delta_mj_per_tick": 0.4993541945546818
+        }
+      }
+    },
+    "AnomalyTransformer": {
+      "32": {
+        "mean_ms": 1.9013781333417985,
+        "p50_ms": 1.9025920000785845,
+        "p95_ms": 1.9583680001346693,
+        "p99_ms": 1.9829872000013893,
+        "max_ms": 2.004224000074828,
+        "power": {
+          "available": true,
+          "source": "jetson_ina3221_sysfs",
+          "n_samples": 28,
+          "power_total_mean_w": 6.129759999999997,
+          "power_total_std_w": 0.03807934117077125,
+          "power_total_max_w": 6.196736,
+          "power_core_mean_w": 1.6237988571428572,
+          "rails_mean_w": {
+            "VDD_IN": 6.129759999999997,
+            "VDD_CPU_GPU_CV": 1.6237988571428572,
+            "VDD_SOC": 1.5470994285714283,
+            "ch4": 11.450731428571428
+          },
+          "temp_mean_c": 48.147,
+          "temp_peak_c": 48.375,
+          "sustained_iters": 1578,
+          "sustained_elapsed_s": 3.0000289279998924,
+          "sustained_mean_ms": 1.9011590164764844,
+          "throughput_hz": 525.9949280062598,
+          "energy_total_mj_per_tick": 11.65364849283689,
+          "power_delta_w": 0.4973462857142845,
+          "energy_delta_mj_per_tick": 0.9455343753968017
+        }
+      },
+      "512": {
+        "mean_ms": 2.8397146666672293,
+        "p50_ms": 2.861071999973319,
+        "p95_ms": 2.8731936000099267,
+        "p99_ms": 2.8818796800192104,
+        "max_ms": 2.895007999995869,
+        "power": {
+          "available": true,
+          "source": "jetson_ina3221_sysfs",
+          "n_samples": 27,
+          "power_total_mean_w": 10.60870874074074,
+          "power_total_std_w": 0.45276931294134465,
+          "power_total_max_w": 10.90368,
+          "power_core_mean_w": 3.581096296296297,
+          "rails_mean_w": {
+            "VDD_IN": 10.60870874074074,
+            "VDD_CPU_GPU_CV": 3.581096296296297,
+            "VDD_SOC": 2.5990897777777775,
+            "ch4": 32.24327111111111
+          },
+          "temp_mean_c": 48.2982962962963,
+          "temp_peak_c": 48.625,
+          "sustained_iters": 1085,
+          "sustained_elapsed_s": 3.00033036800005,
+          "sustained_mean_ms": 2.7652814451613366,
+          "throughput_hz": 361.6268433543322,
+          "energy_total_mj_per_tick": 29.336065437891257,
+          "power_delta_w": 4.976295026455027,
+          "energy_delta_mj_per_tick": 13.76085630230473
+        }
+      }
+    },
+    "SAITS": {
+      "32": {
+        "mean_ms": 2.6158101333483805,
+        "p50_ms": 2.6176000000077693,
+        "p95_ms": 2.6914288001421482,
+        "p99_ms": 2.7267235200065443,
+        "max_ms": 2.7325119999659364,
+        "power": {
+          "available": true,
+          "source": "jetson_ina3221_sysfs",
+          "n_samples": 28,
+          "power_total_mean_w": 6.169071999999998,
+          "power_total_std_w": 0.019039670585385624,
+          "power_total_max_w": 6.196736,
+          "power_core_mean_w": 1.639789714285714,
+          "rails_mean_w": {
+            "VDD_IN": 6.169071999999998,
+            "VDD_CPU_GPU_CV": 1.639789714285714,
+            "VDD_SOC": 1.5467519999999997,
+            "ch4": 11.519554285714284
+          },
+          "temp_mean_c": 48.15810714285714,
+          "temp_peak_c": 48.406,
+          "sustained_iters": 1141,
+          "sustained_elapsed_s": 3.001230719999967,
+          "sustained_mean_ms": 2.63035120070111,
+          "throughput_hz": 380.17736936932744,
+          "energy_total_mj_per_tick": 16.226825942411594,
+          "power_delta_w": 0.5366582857142852,
+          "energy_delta_mj_per_tick": 1.4115997661947695
+        }
+      },
+      "512": {
+        "mean_ms": 3.390880800003515,
+        "p50_ms": 3.3887040000308843,
+        "p95_ms": 3.429855999991105,
+        "p99_ms": 3.4457929599307136,
+        "max_ms": 3.455680000115535,
+        "power": {
+          "available": true,
+          "source": "jetson_ina3221_sysfs",
+          "n_samples": 28,
+          "power_total_mean_w": 10.499689142857147,
+          "power_total_std_w": 0.3345019138597519,
+          "power_total_max_w": 10.70176,
+          "power_core_mean_w": 3.730966857142857,
+          "rails_mean_w": {
+            "VDD_IN": 10.499689142857147,
+            "VDD_CPU_GPU_CV": 3.730966857142857,
+            "VDD_SOC": 2.463186285714286,
+            "ch4": 36.269154285714286
+          },
+          "temp_mean_c": 48.47389285714284,
+          "temp_peak_c": 48.812,
+          "sustained_iters": 884,
+          "sustained_elapsed_s": 3.001111232000085,
+          "sustained_mean_ms": 3.394922208144892,
+          "throughput_hz": 294.55755940470755,
+          "energy_total_mj_per_tick": 35.64562784970354,
+          "power_delta_w": 4.867275428571434,
+          "energy_delta_mj_per_tick": 16.52402144561511
+        }
+      }
+    },
+    "TranAD": {
+      "32": {
+        "mean_ms": 5.732701333334944,
+        "p50_ms": 5.734879999977238,
+        "p95_ms": 5.825625599925388,
+        "p99_ms": 5.898319679981796,
+        "max_ms": 6.049888000006831,
+        "power": {
+          "available": true,
+          "source": "jetson_ina3221_sysfs",
+          "n_samples": 28,
+          "power_total_mean_w": 6.220031999999999,
+          "power_total_std_w": 0.022929110929122764,
+          "power_total_max_w": 6.278272,
+          "power_core_mean_w": 1.633974857142857,
+          "rails_mean_w": {
+            "VDD_IN": 6.220031999999999,
+            "VDD_CPU_GPU_CV": 1.633974857142857,
+            "VDD_SOC": 1.5467519999999997,
+            "ch4": 11.72896
+          },
+          "temp_mean_c": 48.321035714285706,
+          "temp_peak_c": 48.562,
+          "sustained_iters": 523,
+          "sustained_elapsed_s": 3.002433536000126,
+          "sustained_mean_ms": 5.740790699809036,
+          "throughput_hz": 174.19203247268086,
+          "energy_total_mj_per_tick": 35.70790185811459,
+          "power_delta_w": 0.587618285714286,
+          "energy_delta_mj_per_tick": 3.373393589666302
+        }
+      },
+      "512": {
+        "mean_ms": 6.658318933324381,
+        "p50_ms": 6.660736000071665,
+        "p95_ms": 6.727097599878107,
+        "p99_ms": 6.763049279950337,
+        "max_ms": 6.76899199993386,
+        "power": {
+          "available": true,
+          "source": "jetson_ina3221_sysfs",
+          "n_samples": 28,
+          "power_total_mean_w": 10.753069714285715,
+          "power_total_std_w": 0.11175710851883118,
+          "power_total_max_w": 10.863296,
+          "power_core_mean_w": 3.9613348571428566,
+          "rails_mean_w": {
+            "VDD_IN": 10.753069714285715,
+            "VDD_CPU_GPU_CV": 3.9613348571428566,
+            "VDD_SOC": 2.4465599999999994,
+            "ch4": 36.837051428571435
+          },
+          "temp_mean_c": 48.6615,
+          "temp_peak_c": 49.062,
+          "sustained_iters": 449,
+          "sustained_elapsed_s": 3.0010458239999025,
+          "sustained_mean_ms": 6.683843706013146,
+          "throughput_hz": 149.61450985162116,
+          "energy_total_mj_per_tick": 71.87183733014916,
+          "power_delta_w": 5.120656000000002,
+          "energy_delta_mj_per_tick": 34.225664376258464
+        }
+      }
+    },
+    "ModernTCN": {
+      "32": {
+        "mean_ms": 3.5091528000009475,
+        "p50_ms": 3.4908159999531563,
+        "p95_ms": 3.651347200025157,
+        "p99_ms": 3.7047881598618915,
+        "max_ms": 3.7305280000055063,
+        "power": {
+          "available": true,
+          "source": "jetson_ina3221_sysfs",
+          "n_samples": 28,
+          "power_total_mean_w": 6.447167999999998,
+          "power_total_std_w": 0.059393379294328634,
+          "power_total_max_w": 6.52288,
+          "power_core_mean_w": 1.8026057142857141,
+          "rails_mean_w": {
+            "VDD_IN": 6.447167999999998,
+            "VDD_CPU_GPU_CV": 1.8026057142857141,
+            "VDD_SOC": 1.5729188571428572,
+            "ch4": 12.642285714285714
+          },
+          "temp_mean_c": 48.33339285714286,
+          "temp_peak_c": 48.562,
+          "sustained_iters": 858,
+          "sustained_elapsed_s": 3.000515840000162,
+          "sustained_mean_ms": 3.497104708624897,
+          "throughput_hz": 285.9508317076419,
+          "energy_total_mj_per_tick": 22.546421570095752,
+          "power_delta_w": 0.8147542857142849,
+          "energy_delta_mj_per_tick": 2.8492810489437406
+        }
+      },
+      "512": {
+        "mean_ms": 3.776779733340163,
+        "p50_ms": 3.9081919999262027,
+        "p95_ms": 3.9676448001728204,
+        "p99_ms": 3.979281280123814,
+        "max_ms": 3.982175999908577,
+        "power": {
+          "available": true,
+          "source": "jetson_ina3221_sysfs",
+          "n_samples": 28,
+          "power_total_mean_w": 9.527869714285714,
+          "power_total_std_w": 0.23423794439825157,
+          "power_total_max_w": 9.70752,
+          "power_core_mean_w": 3.9475817142857146,
+          "rails_mean_w": {
+            "VDD_IN": 9.527869714285714,
+            "VDD_CPU_GPU_CV": 3.9475817142857146,
+            "VDD_SOC": 1.9643862857142855,
+            "ch4": 29.725337142857143
+          },
+          "temp_mean_c": 48.57882142857142,
+          "temp_peak_c": 48.875,
+          "sustained_iters": 821,
+          "sustained_elapsed_s": 3.00138048000008,
+          "sustained_mean_ms": 3.655761851400828,
+          "throughput_hz": 273.5407941348303,
+          "energy_total_mj_per_tick": 34.83162262660302,
+          "power_delta_w": 3.895456000000001,
+          "energy_delta_mj_per_tick": 14.24085943861047
+        }
+      }
+    },
+    "NaiveOnlineTTA": {
+      "32": {
+        "params": 261182,
+        "per_tick_b1": {
+          "mean_ms": 32.430055466693375,
+          "p50_ms": 32.38324799997372,
+          "p95_ms": 32.67682080005443,
+          "p99_ms": 33.38554560003331,
+          "max_ms": 33.65030400004798,
+          "power": {
+            "available": true,
+            "source": "jetson_ina3221_sysfs",
+            "n_samples": 28,
+            "power_total_mean_w": 6.432608,
+            "power_total_std_w": 0.02955357223754848,
+            "power_total_max_w": 6.482112,
+            "power_core_mean_w": 1.7909760000000001,
+            "rails_mean_w": {
+              "VDD_IN": 6.432608,
+              "VDD_CPU_GPU_CV": 1.7909760000000001,
+              "VDD_SOC": 1.5874560000000006,
+              "ch4": 12.75122285714286
+            },
+            "temp_mean_c": 48.48739285714286,
+            "temp_peak_c": 48.718,
+            "sustained_iters": 91,
+            "sustained_elapsed_s": 3.017749535999883,
+            "sustained_mean_ms": 33.16208281318553,
+            "throughput_hz": 30.154921379135796,
+            "energy_total_mj_per_tick": 213.31867920075973,
+            "power_delta_w": 0.8001942857142872,
+            "energy_delta_mj_per_tick": 26.53610916949503
+          }
+        },
+        "amortized_chunk32": {
+          "mean_ms": 1.2962696666664424,
+          "p50_ms": 1.2961719999999843,
+          "p95_ms": 1.298777400000617,
+          "p99_ms": 1.2997066799993462,
+          "max_ms": 1.2999389999990285,
+          "chunk_raw_mean_ms": 41.480629333326156,
+          "power": {
+            "available": true,
+            "source": "jetson_ina3221_sysfs",
+            "n_samples": 27,
+            "power_total_mean_w": 9.891783111111112,
+            "power_total_std_w": 0.09033274869402164,
+            "power_total_max_w": 9.990656,
+            "power_core_mean_w": 4.077029925925926,
+            "rails_mean_w": {
+              "VDD_IN": 9.891783111111112,
+              "VDD_CPU_GPU_CV": 4.077029925925926,
+              "VDD_SOC": 2.017938962962963,
+              "ch4": 31.23565037037037
+            },
+            "temp_mean_c": 48.64999999999999,
+            "temp_peak_c": 48.968,
+            "sustained_iters": 73,
+            "sustained_elapsed_s": 3.0292470720000892,
+            "sustained_mean_ms": 41.49653523287793,
+            "throughput_hz": 24.09839747795846,
+            "energy_total_mj_per_tick": 12.827335199569035,
+            "power_delta_w": 4.259369396825399,
+            "energy_delta_mj_per_tick": 5.523408507662724
+          }
+        }
+      },
+      "512": {
+        "params": 261182,
+        "per_tick_b1": {
+          "mean_ms": 32.020644266640375,
+          "p50_ms": 31.97753599988573,
+          "p95_ms": 32.32240639990778,
+          "p99_ms": 32.51225087995408,
+          "max_ms": 32.55971199996566,
+          "power": {
+            "available": true,
+            "source": "jetson_ina3221_sysfs",
+            "n_samples": 28,
+            "power_total_mean_w": 8.429664,
+            "power_total_std_w": 0.03853194284523681,
+            "power_total_max_w": 8.480384,
+            "power_core_mean_w": 3.2125531428571423,
+            "rails_mean_w": {
+              "VDD_IN": 8.429664,
+              "VDD_CPU_GPU_CV": 3.2125531428571423,
+              "VDD_SOC": 1.7943062857142855,
+              "ch4": 21.35785142857143
+            },
+            "temp_mean_c": 48.79767857142857,
+            "temp_peak_c": 49.031,
+            "sustained_iters": 92,
+            "sustained_elapsed_s": 3.0160690879999947,
+            "sustained_mean_ms": 32.78335965217386,
+            "throughput_hz": 30.50328003626957,
+            "energy_total_mj_per_tick": 276.3527066589825,
+            "power_delta_w": 2.797250285714288,
+            "energy_delta_mj_per_tick": 91.70326215371757
+          }
+        },
+        "amortized_chunk32": {
+          "mean_ms": 11.250364400000024,
+          "p50_ms": 11.251680999997404,
+          "p95_ms": 11.258557800003643,
+          "p99_ms": 11.259312360004685,
+          "max_ms": 11.259501000004946,
+          "chunk_raw_mean_ms": 360.01166080000075,
+          "power": {
+            "available": true,
+            "source": "jetson_ina3221_sysfs",
+            "n_samples": 10,
+            "power_total_mean_w": 11.241216000000001,
+            "power_total_std_w": 0.05035966385908515,
+            "power_total_max_w": 11.37024,
+            "power_core_mean_w": 4.2710976,
+            "rails_mean_w": {
+              "VDD_IN": 11.241216000000001,
+              "VDD_CPU_GPU_CV": 4.2710976,
+              "VDD_SOC": 2.4974591999999993,
+              "ch4": 43.265280000000004
+            },
+            "temp_mean_c": 49.393299999999996,
+            "temp_peak_c": 49.531,
+            "sustained_iters": 9,
+            "sustained_elapsed_s": 3.2418477119999807,
+            "sustained_mean_ms": 360.2053013333312,
+            "throughput_hz": 2.776194565428141,
+            "energy_total_mj_per_tick": 126.53579989478327,
+            "power_delta_w": 5.6088022857142885,
+            "energy_delta_mj_per_tick": 63.13500992014975
+          }
+        }
+      }
+    },
+    "CLAF": {
+      "32": {
+        "mean_ms": 2.646758466676147,
+        "p50_ms": 2.6217269999051496,
+        "p95_ms": 2.6933898003335344,
+        "p99_ms": 3.386610959805695,
+        "max_ms": 4.1216020003957965,
+        "params": 80190,
+        "jit_traced": true,
+        "power": {
+          "available": true,
+          "source": "jetson_ina3221_sysfs",
+          "n_samples": 28,
+          "power_total_mean_w": 6.065696,
+          "power_total_std_w": 0.025218659758202804,
+          "power_total_max_w": 6.1152,
+          "power_core_mean_w": 1.622345142857143,
+          "rails_mean_w": {
+            "VDD_IN": 6.065696,
+            "VDD_CPU_GPU_CV": 1.622345142857143,
+            "VDD_SOC": 1.5063862857142856,
+            "ch4": 11.176022857142858
+          },
+          "temp_mean_c": 46.48625,
+          "temp_peak_c": 46.718,
+          "sustained_iters": 1127,
+          "sustained_elapsed_s": 3.002250828999877,
+          "sustained_mean_ms": 2.663931525288267,
+          "throughput_hz": 375.3850241671617,
+          "energy_total_mj_per_tick": 16.15859879721494,
+          "power_delta_w": 0.7858971428571406,
+          "energy_delta_mj_per_tick": 2.0935761744911137
+        }
+      },
+      "512": {
+        "mean_ms": 3.97299213336737,
+        "p50_ms": 3.9656960000229446,
+        "p95_ms": 3.98852099974647,
+        "p99_ms": 4.23265901996274,
+        "max_ms": 4.4911810000485275,
+        "params": 110910,
+        "jit_traced": true,
+        "power": {
+          "available": true,
+          "source": "jetson_ina3221_sysfs",
+          "n_samples": 28,
+          "power_total_mean_w": 10.962516571428568,
+          "power_total_std_w": 0.29810502650425424,
+          "power_total_max_w": 11.12832,
+          "power_core_mean_w": 3.6792091428571427,
+          "rails_mean_w": {
+            "VDD_IN": 10.962516571428568,
+            "VDD_CPU_GPU_CV": 3.6792091428571427,
+            "VDD_SOC": 2.6626697142857148,
+            "ch4": 42.05872
+          },
+          "temp_mean_c": 46.78092857142857,
+          "temp_peak_c": 47.187,
+          "sustained_iters": 757,
+          "sustained_elapsed_s": 3.003377621999789,
+          "sustained_mean_ms": 3.9674737410829444,
+          "throughput_hz": 252.04955729008665,
+          "energy_total_mj_per_tick": 43.49349663332947,
+          "power_delta_w": 5.682717714285708,
+          "energy_delta_mj_per_tick": 22.54603330941544
+        }
+      }
+    },
+    "MambaDiff": {
+      "32": {
+        "mean_ms": 5.108430124998146,
+        "p50_ms": 5.117869500054439,
+        "p95_ms": 5.236512999886145,
+        "p99_ms": 5.2872245298931375,
+        "max_ms": 5.382531999657658,
+        "params": 210732,
+        "jit_traced": true,
+        "power": {
+          "available": true,
+          "source": "jetson_ina3221_sysfs",
+          "n_samples": 28,
+          "power_total_mean_w": 6.07152,
+          "power_total_std_w": 0.018645897779404414,
+          "power_total_max_w": 6.1152,
+          "power_core_mean_w": 1.6237988571428572,
+          "rails_mean_w": {
+            "VDD_IN": 6.07152,
+            "VDD_CPU_GPU_CV": 1.6237988571428572,
+            "VDD_SOC": 1.506217142857143,
+            "ch4": 11.201188571428572
+          },
+          "temp_mean_c": 46.61135714285714,
+          "temp_peak_c": 46.875,
+          "sustained_iters": 585,
+          "sustained_elapsed_s": 3.0007646099998055,
+          "sustained_mean_ms": 5.1295121538458215,
+          "throughput_hz": 194.9503130137348,
+          "energy_total_mj_per_tick": 31.14393563231798,
+          "power_delta_w": 0.7917211428571402,
+          "energy_delta_mj_per_tick": 4.061143224742405
+        }
+      },
+      "512": {
+        "mean_ms": 5.730495358344949,
+        "p50_ms": 5.733390999921539,
+        "p95_ms": 5.840052199641832,
+        "p99_ms": 5.893144890078474,
+        "max_ms": 5.909267999868462,
+        "params": 210732,
+        "jit_traced": true,
+        "power": {
+          "available": true,
+          "source": "jetson_ina3221_sysfs",
+          "n_samples": 28,
+          "power_total_mean_w": 6.9007817142857135,
+          "power_total_std_w": 0.05382670380745513,
+          "power_total_max_w": 6.960384,
+          "power_core_mean_w": 2.1940754285714283,
+          "rails_mean_w": {
+            "VDD_IN": 6.9007817142857135,
+            "VDD_CPU_GPU_CV": 2.1940754285714283,
+            "VDD_SOC": 1.5970217142857142,
+            "ch4": 14.599645714285716
+          },
+          "temp_mean_c": 46.63360714285715,
+          "temp_peak_c": 46.843,
+          "sustained_iters": 520,
+          "sustained_elapsed_s": 3.0003805050000665,
+          "sustained_mean_ms": 5.769962509615512,
+          "throughput_hz": 173.3113513880762,
+          "energy_total_mj_per_tick": 39.81725177846883,
+          "power_delta_w": 1.6209828571428542,
+          "energy_delta_mj_per_tick": 9.353010314443706
+        }
+      }
+    },
+    "DyEdgeGAT": {
+      "32": {
+        "mean_ms": 2.7255283500229175,
+        "p50_ms": 2.7290445000289765,
+        "p95_ms": 2.796826149960907,
+        "p99_ms": 2.848679810263093,
+        "max_ms": 2.8615440000976378,
+        "params": 143521,
+        "jit_traced": true,
+        "power": {
+          "available": true,
+          "source": "jetson_ina3221_sysfs",
+          "n_samples": 28,
+          "power_total_mean_w": 6.319039999999998,
+          "power_total_std_w": 0.05447853155142864,
+          "power_total_max_w": 6.359808,
+          "power_core_mean_w": 1.8360411428571426,
+          "rails_mean_w": {
+            "VDD_IN": 6.319039999999998,
+            "VDD_CPU_GPU_CV": 1.8360411428571426,
+            "VDD_SOC": 1.506048,
+            "ch4": 12.305828571428568
+          },
+          "temp_mean_c": 46.63132142857142,
+          "temp_peak_c": 46.812,
+          "sustained_iters": 1097,
+          "sustained_elapsed_s": 3.0006940050002413,
+          "sustained_mean_ms": 2.7353637237923802,
+          "throughput_hz": 365.58209473275224,
+          "energy_total_mj_per_tick": 17.284872785193,
+          "power_delta_w": 1.039241142857139,
+          "energy_delta_mj_per_tick": 2.842702522443953
+        }
+      },
+      "512": {
+        "mean_ms": 2.92021339165179,
+        "p50_ms": 2.9163930000777327,
+        "p95_ms": 2.9870136001818537,
+        "p99_ms": 3.003657269928226,
+        "max_ms": 3.010028000062448,
+        "params": 635041,
+        "jit_traced": true,
+        "power": {
+          "available": true,
+          "source": "jetson_ina3221_sysfs",
+          "n_samples": 28,
+          "power_total_mean_w": 8.536788571428572,
+          "power_total_std_w": 0.25827988733755863,
+          "power_total_max_w": 8.872128,
+          "power_core_mean_w": 2.99856,
+          "rails_mean_w": {
+            "VDD_IN": 8.536788571428572,
+            "VDD_CPU_GPU_CV": 2.99856,
+            "VDD_SOC": 1.9637005714285711,
+            "ch4": 24.237177142857146
+          },
+          "temp_mean_c": 46.811035714285715,
+          "temp_peak_c": 47.218,
+          "sustained_iters": 1021,
+          "sustained_elapsed_s": 3.0001436349998585,
+          "sustained_mean_ms": 2.9384364691477556,
+          "throughput_hz": 340.3170395206922,
+          "energy_total_mj_per_tick": 25.084810867689484,
+          "power_delta_w": 3.2569897142857123,
+          "energy_delta_mj_per_tick": 9.570457356096266
+        }
+      }
+    },
+    "CATCH": {
+      "32": {
+        "mean_ms": 2.500414683333929,
+        "p50_ms": 2.4998554999910994,
+        "p95_ms": 2.563492200033579,
+        "p99_ms": 2.586082320058267,
+        "max_ms": 2.604929999961314,
+        "params": 44744,
+        "jit_traced": true,
+        "power": {
+          "available": true,
+          "source": "jetson_ina3221_sysfs",
+          "n_samples": 28,
+          "power_total_mean_w": 7.110116571428572,
+          "power_total_std_w": 0.131470756638509,
+          "power_total_max_w": 7.204608,
+          "power_core_mean_w": 2.3840114285714287,
+          "rails_mean_w": {
+            "VDD_IN": 7.110116571428572,
+            "VDD_CPU_GPU_CV": 2.3840114285714287,
+            "VDD_SOC": 1.6127154285714285,
+            "ch4": 15.617794285714282
+          },
+          "temp_mean_c": 46.8545357142857,
+          "temp_peak_c": 47.125,
+          "sustained_iters": 1197,
+          "sustained_elapsed_s": 3.000157905999913,
+          "sustained_mean_ms": 2.5063975822889835,
+          "throughput_hz": 398.97899960737425,
+          "energy_total_mj_per_tick": 17.82077898442141,
+          "power_delta_w": 1.8303177142857123,
+          "energy_delta_mj_per_tick": 4.5875038939064074
+        }
+      },
+      "512": {
+        "mean_ms": 9.24767616668305,
+        "p50_ms": 9.22671550006271,
+        "p95_ms": 9.35056445000555,
+        "p99_ms": 9.360623770185157,
+        "max_ms": 9.361102000184474,
+        "params": 309224,
+        "jit_traced": true,
+        "power": {
+          "available": true,
+          "source": "jetson_ina3221_sysfs",
+          "n_samples": 24,
+          "power_total_mean_w": 10.741445333333333,
+          "power_total_std_w": 0.055596445865620306,
+          "power_total_max_w": 10.782528,
+          "power_core_mean_w": 4.220170666666667,
+          "rails_mean_w": {
+            "VDD_IN": 10.741445333333333,
+            "VDD_CPU_GPU_CV": 4.220170666666667,
+            "VDD_SOC": 2.3790373333333332,
+            "ch4": 37.84137333333334
+          },
+          "temp_mean_c": 47.22095833333333,
+          "temp_peak_c": 47.5,
+          "sustained_iters": 324,
+          "sustained_elapsed_s": 3.003819390999979,
+          "sustained_mean_ms": 9.271047503086356,
+          "throughput_hz": 107.86267675439021,
+          "energy_total_mj_per_tick": 99.58444993713859,
+          "power_delta_w": 5.461646476190474,
+          "energy_delta_mj_per_tick": 50.635183925826084
+        }
+      }
+    },
+    "ModAAKR": {
+      "32": {
+        "mean_ms": 0.2241007083284785,
+        "p50_ms": 0.2219579998836707,
+        "p95_ms": 0.2358204000074693,
+        "p99_ms": 0.2569805899474887,
+        "max_ms": 0.38048999977036146,
+        "params": 0,
+        "jit_traced": true,
+        "power": {
+          "available": true,
+          "source": "jetson_ina3221_sysfs",
+          "n_samples": 28,
+          "power_total_mean_w": 6.289156571428569,
+          "power_total_std_w": 0.17304697096358984,
+          "power_total_max_w": 6.878976,
+          "power_core_mean_w": 1.7907542857142862,
+          "rails_mean_w": {
+            "VDD_IN": 6.289156571428569,
+            "VDD_CPU_GPU_CV": 1.7907542857142862,
+            "VDD_SOC": 1.5336685714285714,
+            "ch4": 11.874559999999999
+          },
+          "temp_mean_c": 47.250714285714295,
+          "temp_peak_c": 47.593,
+          "sustained_iters": 13485,
+          "sustained_elapsed_s": 3.000056667000081,
+          "sustained_mean_ms": 0.22247361268076238,
+          "throughput_hz": 4494.915095548639,
+          "energy_total_mj_per_tick": 1.399171383160671,
+          "power_delta_w": 1.0093577142857093,
+          "energy_delta_mj_per_tick": 0.2245554571843385
+        }
+      },
+      "512": {
+        "mean_ms": 0.22464416668981357,
+        "p50_ms": 0.2230774998679408,
+        "p95_ms": 0.23634039994249179,
+        "p99_ms": 0.2538703600066583,
+        "max_ms": 0.3803940003308526,
+        "params": 0,
+        "jit_traced": true,
+        "power": {
+          "available": true,
+          "source": "jetson_ina3221_sysfs",
+          "n_samples": 28,
+          "power_total_mean_w": 6.167615999999997,
+          "power_total_std_w": 0.0240129671635972,
+          "power_total_max_w": 6.196736,
+          "power_core_mean_w": 1.7342811428571434,
+          "rails_mean_w": {
+            "VDD_IN": 6.167615999999997,
+            "VDD_CPU_GPU_CV": 1.7342811428571434,
+            "VDD_SOC": 1.5104091428571427,
+            "ch4": 11.642148571428569
+          },
+          "temp_mean_c": 47.161464285714274,
+          "temp_peak_c": 47.406,
+          "sustained_iters": 13470,
+          "sustained_elapsed_s": 3.0001749879997988,
+          "sustained_mean_ms": 0.22273014016331097,
+          "throughput_hz": 4489.73811656912,
+          "energy_total_mj_per_tick": 1.3737139761534787,
+          "power_delta_w": 0.8878171428571378,
+          "energy_delta_mj_per_tick": 0.19774363666796058
+        }
+      }
+    }
+  },
+  "temp_end_c": 47.312,
+  "platform_post": {
+    "board_tag": "jetson_orin_nano",
+    "board_model": "NVIDIA Orin Nano Developer Kit",
+    "arch": "aarch64",
+    "os": "Linux 5.10.104-tegra",
+    "cpu_model": "ARMv8 Processor rev 1 (v8l)",
+    "cpu_cores_logical": 6,
+    "ram_total_gb": 7.16,
+    "cpu_governor": "schedutil",
+    "cpu_cur_mhz": 1510.4,
+    "cpu_max_mhz": 1510.4,
+    "l4t_release": "# R35 (release), REVISION: 3.1, GCID: 32827747, BOARD: t186ref, EABI: aarch64, DATE: Sun Mar 19 15:19:21 UTC 2023",
+    "jetson_nvpmodel": "NV Power Mode: 15W | 0"
+  },
+  "timestamp_new_baselines_utc": "2026-12-03T08:32:17.683440+00:00",
+  "astute_k_mask_sweep_cpu": {
+    "1": {
+      "mean_ms": 1.890870933326975,
+      "p50_ms": 1.885656000013114,
+      "p95_ms": 1.9407050497875389,
+      "p99_ms": 2.0202625203364732,
+      "max_ms": 2.05012300011731,
+      "power": null
+    },
+    "4": {
+      "mean_ms": 1.8813915667048302,
+      "p50_ms": 1.8782795000333863,
+      "p95_ms": 1.9329625999489508,
+      "p99_ms": 1.9813853600271614,
+      "max_ms": 1.9945700000789657,
+      "power": null
+    },
+    "11": {
+      "mean_ms": 1.8796896833653893,
+      "p50_ms": 1.8715749999955733,
+      "p95_ms": 1.9355402000655886,
+      "p99_ms": 1.9991717297943978,
+      "max_ms": 2.025258999765356,
+      "power": null
+    },
+    "22": {
+      "mean_ms": 1.882451108334256,
+      "p50_ms": 1.8780720001814188,
+      "p95_ms": 1.9288752496549932,
+      "p99_ms": 1.9967933601492405,
+      "max_ms": 2.0625719998861314,
+      "power": {
+        "available": true,
+        "source": "jetson_ina3221_sysfs",
+        "n_samples": 28,
+        "power_total_mean_w": 5.837104000000001,
+        "power_total_std_w": 0.015613860509175782,
+        "power_total_max_w": 5.870592,
+        "power_core_mean_w": 1.4965394285714282,
+        "rails_mean_w": {
+          "VDD_IN": 5.837104000000001,
+          "VDD_CPU_GPU_CV": 1.4965394285714282,
+          "VDD_SOC": 1.4676479999999994,
+          "ch4": 10.235520000000003
+        },
+        "temp_mean_c": 45.70842857142857,
+        "temp_peak_c": 46.0,
+        "sustained_iters": 1569,
+        "sustained_elapsed_s": 3.0017010480000863,
+        "sustained_mean_ms": 1.9131300497132482,
+        "throughput_hz": 522.7036186849327,
+        "energy_total_mj_per_tick": 11.167139065701402,
+        "power_delta_w": 0.5573051428571416,
+        "energy_delta_mj_per_tick": 1.0661972156597321
+      }
+    }
+  },
+  "astute_k_mask_sweep_cuda": {
+    "1": {
+      "mean_ms": 5.263674741649993,
+      "p50_ms": 5.264140999997835,
+      "p95_ms": 5.362440000067181,
+      "p99_ms": 5.407159079891244,
+      "max_ms": 5.788168999970367
+    },
+    "4": {
+      "mean_ms": 5.237540900035735,
+      "p50_ms": 5.239420999942013,
+      "p95_ms": 5.332413450150852,
+      "p99_ms": 5.393238250348986,
+      "max_ms": 5.431456999758666
+    },
+    "11": {
+      "mean_ms": 5.233540925007674,
+      "p50_ms": 5.2381250000053114,
+      "p95_ms": 5.343103049835918,
+      "p99_ms": 5.388584129714218,
+      "max_ms": 5.397184999765159
+    },
+    "22": {
+      "mean_ms": 5.434517033328727,
+      "p50_ms": 5.359167999813508,
+      "p95_ms": 5.896734599969022,
+      "p99_ms": 6.180627860171627,
+      "max_ms": 6.2268689998745685
+    }
+  }
+}

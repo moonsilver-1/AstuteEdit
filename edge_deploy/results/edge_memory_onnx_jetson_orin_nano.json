@@ -1,0 +1,221 @@
+{
+  "timestamp_utc": "2026-12-03T08:28:54.993565+00:00",
+  "platform": {
+    "board_tag": "jetson_orin_nano",
+    "board_model": "NVIDIA Orin Nano Developer Kit",
+    "arch": "aarch64",
+    "os": "Linux 5.10.104-tegra",
+    "cpu_model": "ARMv8 Processor rev 1 (v8l)",
+    "cpu_cores_logical": 6,
+    "ram_total_gb": 7.16,
+    "cpu_governor": "schedutil",
+    "cpu_cur_mhz": 1510.4,
+    "cpu_max_mhz": 1510.4,
+    "l4t_release": "# R35 (release), REVISION: 3.1, GCID: 32827747, BOARD: t186ref, EABI: aarch64, DATE: Sun Mar 19 15:19:21 UTC 2023",
+    "jetson_nvpmodel": "NV Power Mode: 15W | 0"
+  },
+  "torch_version": "1.12.0a0+2c916ef.nv22.3",
+  "bare_torch_rss": {
+    "rss_mb": 169.95703125,
+    "vm_hwm_mb": 169.95703125
+  },
+  "isolated_torch_memory": {
+    "AstuteEdit_Nom": {
+      "model": "AstuteEdit_Nom",
+      "L": 512,
+      "disk_kb": 340.35,
+      "state_kb": 432.63,
+      "rss_before_mb": 167.66,
+      "peak_rss_mb": 197.49,
+      "rss_after_mb": 197.49,
+      "rss_delta_mb": 29.83
+    },
+    "AstuteEdit_WCET": {
+      "model": "AstuteEdit_WCET",
+      "L": 512,
+      "disk_kb": 391.38,
+      "state_kb": 432.63,
+      "rss_before_mb": 170.36,
+      "peak_rss_mb": 200.3,
+      "rss_after_mb": 200.3,
+      "rss_delta_mb": 29.94
+    },
+    "AstuteEdit_Both": {
+      "model": "AstuteEdit_Both",
+      "L": 512,
+      "disk_kb": 731.73,
+      "state_kb": 432.63,
+      "rss_before_mb": 167.84,
+      "peak_rss_mb": 202.56,
+      "rss_after_mb": 202.56,
+      "rss_delta_mb": 34.72
+    },
+    "SubPCA": {
+      "model": "SubPCA",
+      "L": 512,
+      "disk_kb": 30.91,
+      "state_kb": 30.91,
+      "rss_before_mb": 168.22,
+      "peak_rss_mb": 173.36,
+      "rss_after_mb": 172.64,
+      "rss_delta_mb": 5.14
+    },
+    "ModAAKR": {
+      "model": "ModAAKR",
+      "L": 512,
+      "disk_kb": 175.84,
+      "state_kb": 172.0,
+      "rss_before_mb": 167.76,
+      "peak_rss_mb": 642.51,
+      "rss_after_mb": 195.46,
+      "rss_delta_mb": 474.75
+    },
+    "GDN": {
+      "model": "GDN",
+      "L": 512,
+      "disk_kb": 227.18,
+      "state_kb": 183.0,
+      "rss_before_mb": 165.85,
+      "peak_rss_mb": 190.38,
+      "rss_after_mb": 190.38,
+      "rss_delta_mb": 24.53
+    },
+    "AnomalyTransformer": {
+      "model": "AnomalyTransformer",
+      "L": 512,
+      "disk_kb": 1309.83,
+      "state_kb": 4374.43,
+      "rss_before_mb": 165.78,
+      "peak_rss_mb": 252.27,
+      "rss_after_mb": 241.74,
+      "rss_delta_mb": 86.49
+    },
+    "SAITS": {
+      "model": "SAITS",
+      "L": 512,
+      "disk_kb": 1608.08,
+      "state_kb": 2622.9,
+      "rss_before_mb": 169.45,
+      "peak_rss_mb": 259.5,
+      "rss_after_mb": 251.64,
+      "rss_delta_mb": 90.05
+    },
+    "TranAD": {
+      "model": "TranAD",
+      "L": 512,
+      "disk_kb": 879.04,
+      "state_kb": 868.42,
+      "rss_before_mb": 169.68,
+      "peak_rss_mb": 237.47,
+      "rss_after_mb": 229.61,
+      "rss_delta_mb": 67.79
+    },
+    "ModernTCN": {
+      "model": "ModernTCN",
+      "L": 512,
+      "disk_kb": 1027.46,
+      "state_kb": 1020.24,
+      "rss_before_mb": 170.0,
+      "peak_rss_mb": 206.01,
+      "rss_after_mb": 206.01,
+      "rss_delta_mb": 36.01
+    },
+    "NaiveOnlineTTA": {
+      "model": "NaiveOnlineTTA",
+      "L": 512,
+      "disk_kb": 1028.45,
+      "state_kb": 1020.24,
+      "rss_before_mb": 166.34,
+      "peak_rss_mb": 228.67,
+      "rss_after_mb": 228.26,
+      "rss_delta_mb": 62.33
+    },
+    "CLAF": {
+      "model": "CLAF",
+      "L": 512,
+      "disk_kb": 1468.28,
+      "state_kb": 2481.24,
+      "rss_before_mb": 168.43,
+      "peak_rss_mb": 281.48,
+      "rss_after_mb": 273.48,
+      "rss_delta_mb": 113.05
+    },
+    "MambaDiff": {
+      "model": "MambaDiff",
+      "L": 512,
+      "disk_kb": 851.33,
+      "state_kb": 823.25,
+      "rss_before_mb": 170.03,
+      "peak_rss_mb": 214.82,
+      "rss_after_mb": 213.79,
+      "rss_delta_mb": 44.79
+    },
+    "DyEdgeGAT": {
+      "model": "DyEdgeGAT",
+      "L": 512,
+      "disk_kb": 2495.77,
+      "state_kb": 2480.63,
+      "rss_before_mb": 169.63,
+      "peak_rss_mb": 226.24,
+      "rss_after_mb": 207.83,
+      "rss_delta_mb": 56.61
+    },
+    "CATCH": {
+      "model": "CATCH",
+      "L": 512,
+      "disk_kb": 1220.63,
+      "state_kb": 1207.91,
+      "rss_before_mb": 168.28,
+      "peak_rss_mb": 304.79,
+      "rss_after_mb": 290.39,
+      "rss_delta_mb": 136.52
+    }
+  },
+  "onnx_runtime": {
+    "available": true,
+    "parity": {
+      "nom_onnx_fp32_max_diff": 2.86102294921875e-06,
+      "wcet_onnx_fp32_max_diff": 1.1920928955078125e-07
+    },
+    "fp32": {
+      "nom": {
+        "onnx_file_kb": 347.53,
+        "ort_version": "1.19.2",
+        "peak_rss_mb": 47.24,
+        "rss_mb": 47.24,
+        "mean_ms": 0.3786316599719915,
+        "p99_ms": 0.40679668017673976
+      },
+      "wcet": {
+        "onnx_file_kb": 362.39,
+        "ort_version": "1.19.2",
+        "peak_rss_mb": 47.97,
+        "rss_mb": 47.97,
+        "mean_ms": 0.45383594667024835,
+        "p99_ms": 0.48735302973454964
+      }
+    },
+    "int8": {
+      "nom": {
+        "onnx_file_kb": 184.62,
+        "ort_version": "1.19.2",
+        "peak_rss_mb": 48.27,
+        "rss_mb": 48.27,
+        "mean_ms": 0.44074335336517834,
+        "p99_ms": 0.4803714400941314
+      },
+      "wcet": {
+        "onnx_file_kb": 220.06,
+        "ort_version": "1.19.2",
+        "peak_rss_mb": 48.33,
+        "rss_mb": 48.33,
+        "mean_ms": 0.5269094666952393,
+        "p99_ms": 0.5623087201820453
+      }
+    }
+  },
+  "cuda_fp16": {
+    "available": false,
+    "error": "expected scalar type Float but found Half"
+  }
+}

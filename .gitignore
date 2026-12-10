@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.log
+.DS_Store
+Thumbs.db
+
+# Raw public benchmark datasets (place locally under data/)
+data/hai-23.05/
+data/hai-22.04/
+data/batadal/
+data/lead1/
+data/skab/
+data/msu_ornl/
+*.csv
+*.parquet

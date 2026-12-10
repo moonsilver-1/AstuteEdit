@@ -1,0 +1,28 @@
+{
+  "dataset": "batadal",
+  "model_name": "AstuteEditMamba_v3",
+  "trained_on": "real_batadal_full",
+  "train_sec": 101.6761989556253,
+  "n_channels": 43,
+  "d_joint": 24,
+  "n_layers": 2,
+  "bank_size": 256,
+  "top_k": 7,
+  "trim_beta": 0.3,
+  "params": 42042,
+  "flops_nominal": 161120.0,
+  "flops_wcet": 263024.0,
+  "bank_ram_kb": 68.0,
+  "jit_verify_max_diff_nom": 0.0,
+  "jit_verify_max_diff_wcet": 0.0,
+  "files": {
+    "state_dict_pt": "astute_edit_batadal.pt",
+    "nom_jit_pt": "astute_edit_batadal_nom_jit.pt",
+    "wcet_jit_pt": "astute_edit_batadal_wcet_jit.pt"
+  },
+  "sizes_kb": {
+    "state_dict_kb": 329.38,
+    "nom_jit_kb": 232.12,
+    "wcet_jit_kb": 243.26
+  }
+}

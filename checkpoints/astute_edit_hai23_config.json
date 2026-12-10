@@ -1,0 +1,28 @@
+{
+  "dataset": "hai23",
+  "model_name": "AstuteEditMamba_v3",
+  "trained_on": "real_hai23_full",
+  "train_sec": 281.22616303898394,
+  "n_channels": 86,
+  "d_joint": 24,
+  "n_layers": 2,
+  "bank_size": 256,
+  "top_k": 7,
+  "trim_beta": 0.3,
+  "params": 66681,
+  "flops_nominal": 261568.0,
+  "flops_wcet": 423328.0,
+  "bank_ram_kb": 111.0,
+  "jit_verify_max_diff_nom": 0.0,
+  "jit_verify_max_diff_wcet": 0.0,
+  "files": {
+    "state_dict_pt": "astute_edit_hai23.pt",
+    "nom_jit_pt": "astute_edit_hai23_nom_jit.pt",
+    "wcet_jit_pt": "astute_edit_hai23_wcet_jit.pt"
+  },
+  "sizes_kb": {
+    "state_dict_kb": 491.74,
+    "nom_jit_kb": 341.13,
+    "wcet_jit_kb": 391.47
+  }
+}

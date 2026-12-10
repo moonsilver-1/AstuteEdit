@@ -1,0 +1,220 @@
+{
+  "timestamp_utc": "2026-12-03T08:28:36.955909+00:00",
+  "platform": {
+    "board_tag": "rpi5b",
+    "board_model": "Raspberry Pi 5 Model B Rev 1.1",
+    "arch": "aarch64",
+    "os": "Linux 6.18.50+rpt-rpi-2712",
+    "cpu_model": "Raspberry Pi 5 Model B Rev 1.1",
+    "cpu_cores_logical": 4,
+    "ram_total_gb": 3.95,
+    "cpu_governor": "performance",
+    "cpu_cur_mhz": 2400.0,
+    "cpu_max_mhz": 2400.0,
+    "rpi_throttled": "throttled=0x50000",
+    "rpi_arm_clock_mhz": 2400.0
+  },
+  "torch_version": "2.15.0+cpu",
+  "bare_torch_rss": {
+    "rss_mb": 229.6875,
+    "vm_hwm_mb": 229.6875
+  },
+  "isolated_torch_memory": {
+    "AstuteEdit_Nom": {
+      "model": "AstuteEdit_Nom",
+      "L": 512,
+      "disk_kb": 340.7,
+      "state_kb": 432.63,
+      "rss_before_mb": 230.06,
+      "peak_rss_mb": 270.23,
+      "rss_after_mb": 270.23,
+      "rss_delta_mb": 40.17
+    },
+    "AstuteEdit_WCET": {
+      "model": "AstuteEdit_WCET",
+      "L": 512,
+      "disk_kb": 391.29,
+      "state_kb": 432.63,
+      "rss_before_mb": 230.06,
+      "peak_rss_mb": 270.92,
+      "rss_after_mb": 270.92,
+      "rss_delta_mb": 40.86
+    },
+    "AstuteEdit_Both": {
+      "model": "AstuteEdit_Both",
+      "L": 512,
+      "disk_kb": 732.0,
+      "state_kb": 432.63,
+      "rss_before_mb": 230.06,
+      "peak_rss_mb": 273.22,
+      "rss_after_mb": 273.22,
+      "rss_delta_mb": 43.16
+    },
+    "SubPCA": {
+      "model": "SubPCA",
+      "L": 512,
+      "disk_kb": 30.91,
+      "state_kb": 30.91,
+      "rss_before_mb": 230.05,
+      "peak_rss_mb": 236.86,
+      "rss_after_mb": 236.86,
+      "rss_delta_mb": 6.81
+    },
+    "ModAAKR": {
+      "model": "ModAAKR",
+      "L": 512,
+      "disk_kb": 176.31,
+      "state_kb": 172.0,
+      "rss_before_mb": 230.08,
+      "peak_rss_mb": 728.8,
+      "rss_after_mb": 716.55,
+      "rss_delta_mb": 498.72
+    },
+    "GDN": {
+      "model": "GDN",
+      "L": 512,
+      "disk_kb": 227.53,
+      "state_kb": 183.0,
+      "rss_before_mb": 230.11,
+      "peak_rss_mb": 258.11,
+      "rss_after_mb": 258.11,
+      "rss_delta_mb": 28.0
+    },
+    "AnomalyTransformer": {
+      "model": "AnomalyTransformer",
+      "L": 512,
+      "disk_kb": 1310.24,
+      "state_kb": 4374.43,
+      "rss_before_mb": 230.08,
+      "peak_rss_mb": 290.05,
+      "rss_after_mb": 290.05,
+      "rss_delta_mb": 59.97
+    },
+    "SAITS": {
+      "model": "SAITS",
+      "L": 512,
+      "disk_kb": 1608.18,
+      "state_kb": 2622.9,
+      "rss_before_mb": 230.09,
+      "peak_rss_mb": 277.0,
+      "rss_after_mb": 277.0,
+      "rss_delta_mb": 46.91
+    },
+    "TranAD": {
+      "model": "TranAD",
+      "L": 512,
+      "disk_kb": 877.94,
+      "state_kb": 868.42,
+      "rss_before_mb": 230.06,
+      "peak_rss_mb": 283.02,
+      "rss_after_mb": 283.02,
+      "rss_delta_mb": 52.95
+    },
+    "ModernTCN": {
+      "model": "ModernTCN",
+      "L": 512,
+      "disk_kb": 1027.81,
+      "state_kb": 1020.24,
+      "rss_before_mb": 230.08,
+      "peak_rss_mb": 267.94,
+      "rss_after_mb": 267.94,
+      "rss_delta_mb": 37.86
+    },
+    "NaiveOnlineTTA": {
+      "model": "NaiveOnlineTTA",
+      "L": 512,
+      "disk_kb": 1028.63,
+      "state_kb": 1020.24,
+      "rss_before_mb": 230.06,
+      "peak_rss_mb": 368.42,
+      "rss_after_mb": 362.97,
+      "rss_delta_mb": 138.36
+    },
+    "CLAF": {
+      "model": "CLAF",
+      "L": 512,
+      "disk_kb": 1468.44,
+      "state_kb": 2481.24,
+      "rss_before_mb": 230.05,
+      "peak_rss_mb": 282.89,
+      "rss_after_mb": 276.95,
+      "rss_delta_mb": 52.84
+    },
+    "MambaDiff": {
+      "model": "MambaDiff",
+      "L": 512,
+      "disk_kb": 851.18,
+      "state_kb": 823.25,
+      "rss_before_mb": 230.08,
+      "peak_rss_mb": 281.39,
+      "rss_after_mb": 281.39,
+      "rss_delta_mb": 51.31
+    },
+    "DyEdgeGAT": {
+      "model": "DyEdgeGAT",
+      "L": 512,
+      "disk_kb": 2495.74,
+      "state_kb": 2480.63,
+      "rss_before_mb": 230.08,
+      "peak_rss_mb": 278.47,
+      "rss_after_mb": 278.47,
+      "rss_delta_mb": 48.39
+    },
+    "CATCH": {
+      "model": "CATCH",
+      "L": 512,
+      "disk_kb": 1220.79,
+      "state_kb": 1207.91,
+      "rss_before_mb": 230.08,
+      "peak_rss_mb": 302.77,
+      "rss_after_mb": 301.52,
+      "rss_delta_mb": 72.69
+    }
+  },
+  "onnx_runtime": {
+    "available": true,
+    "parity": {
+      "nom_onnx_fp32_max_diff": 9.5367431640625e-07,
+      "wcet_onnx_fp32_max_diff": 7.450580596923828e-08
+    },
+    "fp32": {
+      "nom": {
+        "onnx_file_kb": 347.53,
+        "ort_version": "1.32.0",
+        "peak_rss_mb": 65.25,
+        "rss_mb": 65.27,
+        "mean_ms": 0.2886291000231722,
+        "p99_ms": 0.3112078603089684
+      },
+      "wcet": {
+        "onnx_file_kb": 362.39,
+        "ort_version": "1.32.0",
+        "peak_rss_mb": 65.55,
+        "rss_mb": 65.56,
+        "mean_ms": 0.3484173133377529,
+        "p99_ms": 0.3667042098868478
+      }
+    },
+    "int8": {
+      "nom": {
+        "onnx_file_kb": 184.62,
+        "ort_version": "1.32.0",
+        "peak_rss_mb": 66.06,
+        "rss_mb": 66.08,
+        "mean_ms": 0.3140760400189417,
+        "p99_ms": 0.3294490498274172
+      },
+      "wcet": {
+        "onnx_file_kb": 220.06,
+        "ort_version": "1.32.0",
+        "peak_rss_mb": 66.45,
+        "rss_mb": 66.47,
+        "mean_ms": 0.37796196001484833,
+        "p99_ms": 0.39659556979131594
+      }
+    }
+  },
+  "cuda_fp16": {
+    "available": false
+  }
+}

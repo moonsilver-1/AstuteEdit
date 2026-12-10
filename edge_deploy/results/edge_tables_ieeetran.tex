@@ -1,0 +1,69 @@
+% Auto-generated publication-grade IEEEtran booktabs tables for real ARM/Jetson edge hardware
+% Requires: \usepackage{booktabs}
+
+\begin{table*}[t]
+\centering
+\caption{Real-Hardware Edge Deployment Profiling Across Industrial Topologies (1-Thread FP32 TorchScript)}
+\label{tab:edge_real_hardware}
+\scriptsize
+\renewcommand{\arraystretch}{1.08}
+\begin{tabular}{@{}llccccccccc@{}}
+\toprule
+Edge Platform & Dataset ($C$) & Nom.\ (ms) & Nom.\ P99 & WCET (ms) & WCET P99 & E2E CRC & Power (W) & Energy (mJ/tick) & Comm.\ (s) & RSS (MB) \\
+\midrule
+Jetson Orin Nano (8GB), 15W & \texttt{hai23} (86) & 1.271 & 1.327 & 1.824 & 1.915 & 4.006 & 6.32 & 8.024 & 0.063 & 224.2 \\
+Jetson Orin Nano (8GB), 15W & \texttt{batadal} (43) & 1.166 & 1.245 & 1.610 & 1.675 & 3.670 & 8.07 & 9.587 & 0.027 & 455.3 \\
+Jetson Orin Nano (8GB), 15W & \texttt{lead1} (84) & 1.256 & 1.321 & 1.796 & 1.873 & 3.978 & 6.37 & 7.961 & 0.056 & 467.9 \\
+Jetson Orin Nano (8GB), 15W & \texttt{skab} (8) & 1.054 & 1.112 & 1.421 & 1.479 & 2.064 & 6.34 & 6.721 & 0.006 & 482.4 \\
+\midrule
+Raspberry Pi 5B (4GB) & \texttt{hai23} (86) & 2.687 & 2.761 & 3.946 & 4.022 & 7.391 & 4.90 & 13.509 & 0.073 & 291.6 \\
+Raspberry Pi 5B (4GB) & \texttt{batadal} (43) & 2.608 & 2.670 & 3.797 & 3.847 & 7.188 & 4.98 & 13.441 & 0.020 & 441.3 \\
+Raspberry Pi 5B (4GB) & \texttt{lead1} (84) & 2.716 & 2.777 & 3.968 & 4.043 & 7.395 & 5.00 & 13.825 & 0.055 & 460.1 \\
+Raspberry Pi 5B (4GB) & \texttt{skab} (8) & 2.552 & 2.613 & 3.723 & 3.793 & 3.296 & 4.84 & 12.607 & 0.004 & 483.9 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{table}[t]
+\centering
+\caption{Lookback Horizon Scaling on Jetson Orin Nano (8GB), 15W ($C=86$, 1-Thread FP32)}
+\label{tab:horizon_jetson_orin_nano}
+\scriptsize
+\renewcommand{\arraystretch}{1.06}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Method & $L{=}32$ & $L{=}128$ & $L{=}512$ & Scale & $E_{512}$ (mJ) \\
+\midrule
+GDN & \textbf{0.52} & \textbf{0.57} & \textbf{0.69} & 1.34$\times$ & \textbf{6.49} \\
+AnomalyTrans. & \underline{0.93} & 3.80 & 33.31 & 35.69$\times$ & 303.83 \\
+SAITS & 1.55 & 5.28 & 38.41 & 24.86$\times$ & 362.28 \\
+TranAD & 2.84 & 10.76 & 84.90 & 29.91$\times$ & 782.91 \\
+ModernTCN & 14.59 & 20.41 & 44.54 & 3.05$\times$ & 402.42 \\
+\midrule
+\textbf{AstuteEdit (Nom.)} & 1.27 & \underline{1.27} & \underline{1.27} & 1.00$\times$ & \underline{8.02} \\
+\textbf{AstuteEdit (WCET)} & 1.82 & 1.82 & 1.82 & 1.00$\times$ & 11.51 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{Lookback Horizon Scaling on Raspberry Pi 5B (4GB) ($C=86$, 1-Thread FP32)}
+\label{tab:horizon_rpi5b}
+\scriptsize
+\renewcommand{\arraystretch}{1.06}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Method & $L{=}32$ & $L{=}128$ & $L{=}512$ & Scale & $E_{512}$ (mJ) \\
+\midrule
+GDN & \textbf{0.40} & \textbf{0.44} & \textbf{0.62} & 1.55$\times$ & \textbf{3.51} \\
+AnomalyTrans. & \underline{2.04} & 3.48 & 24.87 & 12.20$\times$ & 86.51 \\
+SAITS & 2.69 & 4.56 & 28.24 & 10.50$\times$ & 107.82 \\
+TranAD & 3.97 & 8.06 & 58.53 & 14.76$\times$ & 241.17 \\
+ModernTCN & 6.84 & 10.40 & 26.33 & 3.85$\times$ & 90.78 \\
+\midrule
+\textbf{AstuteEdit (Nom.)} & 2.69 & \underline{2.69} & \underline{2.69} & 1.00$\times$ & \underline{13.51} \\
+\textbf{AstuteEdit (WCET)} & 3.95 & 3.95 & 3.95 & 1.00$\times$ & 20.39 \\
+\bottomrule
+\end{tabular}
+\end{table}

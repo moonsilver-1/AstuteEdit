@@ -1,0 +1,28 @@
+{
+  "dataset": "lead1",
+  "model_name": "AstuteEditMamba_v3",
+  "trained_on": "real_lead1_full",
+  "train_sec": 41.06445352733135,
+  "n_channels": 84,
+  "d_joint": 24,
+  "n_layers": 2,
+  "bank_size": 256,
+  "top_k": 7,
+  "trim_beta": 0.3,
+  "params": 65289,
+  "flops_nominal": 256896.0,
+  "flops_wcet": 415872.0,
+  "bank_ram_kb": 109.0,
+  "jit_verify_max_diff_nom": 0.0,
+  "jit_verify_max_diff_wcet": 0.0,
+  "files": {
+    "state_dict_pt": "astute_edit_lead1.pt",
+    "nom_jit_pt": "astute_edit_lead1_nom_jit.pt",
+    "wcet_jit_pt": "astute_edit_lead1_wcet_jit.pt"
+  },
+  "sizes_kb": {
+    "state_dict_kb": 467.68,
+    "nom_jit_kb": 335.51,
+    "wcet_jit_kb": 383.41
+  }
+}

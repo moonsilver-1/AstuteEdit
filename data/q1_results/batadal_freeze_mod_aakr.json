@@ -1,0 +1,23 @@
+{
+  "protocol": "BATADAL official test (2,089 h), 200 clean counterfactual frozen-value replay windows (seed=42), repeat-confirmed (run>=3) + q=0.95 clean validation threshold, matching scripts/evaluate_water_external.py",
+  "Forward": {
+    "hlth_mae": 0.0,
+    "whole_mae": 0.03976,
+    "vs_fwd_pct": 0.0
+  },
+  "PeerPCA": {
+    "hlth_mae": 0.02779,
+    "whole_mae": 0.04459,
+    "vs_fwd_pct": -12.16
+  },
+  "ZeroDiagRidge": {
+    "hlth_mae": 0.02381,
+    "whole_mae": 0.03488,
+    "vs_fwd_pct": 12.27
+  },
+  "ModAAKR": {
+    "hlth_mae": 0.00424,
+    "whole_mae": 0.03324,
+    "vs_fwd_pct": 16.39
+  }
+}

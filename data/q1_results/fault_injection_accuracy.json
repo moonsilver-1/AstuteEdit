@@ -1,0 +1,92 @@
+{
+  "batadal_official": {
+    "stream_clean": {
+      "ticks": 2089,
+      "non_finite_outputs": 0,
+      "faults_injected": {
+        "drop": 0,
+        "ooo": 0,
+        "nan": 0
+      },
+      "auprc": 0.8133185426474231,
+      "auroc": 0.8829783193635751,
+      "vus_pr": 0.8017493435802852,
+      "vus_roc": 0.8707337272815813,
+      "pirr_pct": 59.284183498896695,
+      "cfir": 0.009512485136741973
+    },
+    "stream_fault_5drop_2ooo_3nan": {
+      "ticks": 2089,
+      "non_finite_outputs": 0,
+      "faults_injected": {
+        "drop": 104,
+        "ooo": 41,
+        "nan": 59
+      },
+      "auprc": 0.7837435170597461,
+      "auroc": 0.8766817027815839,
+      "vus_pr": 0.7698139169099846,
+      "vus_roc": 0.8647499634934338,
+      "pirr_pct": 55.92569663384749,
+      "cfir": 0.017241379310344827
+    },
+    "stream_delta": {
+      "delta_vus_pr": -0.03193542667030058,
+      "delta_auprc": -0.029575025587676995,
+      "delta_pirr_pp": -3.3584868650492083
+    },
+    "frozen_replay_clean": {
+      "non_finite": 0,
+      "target_mae": 0.4897961581534045,
+      "peer_mae": 0.0074017715162082295,
+      "whole_mae": 0.028993759341382257
+    },
+    "frozen_replay_fault_5drop_2ooo_3nan": {
+      "non_finite": 0,
+      "target_mae": 0.5081552618936216,
+      "peer_mae": 0.030075502201441947,
+      "whole_mae": 0.05147436718968497
+    },
+    "frozen_delta": {
+      "delta_whole_mae": 0.022480607848302712,
+      "delta_whole_mae_pct": 77.53602278203557
+    }
+  },
+  "hai23_full": {
+    "stream_clean": {
+      "ticks": 230400,
+      "non_finite_outputs": 0,
+      "faults_injected": {
+        "drop": 0,
+        "ooo": 0,
+        "nan": 0
+      },
+      "auprc": 0.3252932377181361,
+      "auroc": 0.7014234366551921,
+      "vus_pr": 0.18499858831521843,
+      "vus_roc": 0.677211193880927,
+      "pirr_pct": 47.67887485728496,
+      "cfir": 0.10109596075622644
+    },
+    "stream_fault_5drop_2ooo_3nan": {
+      "ticks": 230400,
+      "non_finite_outputs": 0,
+      "faults_injected": {
+        "drop": 11519,
+        "ooo": 4607,
+        "nan": 6493
+      },
+      "auprc": 0.32337350390496655,
+      "auroc": 0.7004445556803522,
+      "vus_pr": 0.18403173387872931,
+      "vus_roc": 0.6747891126431589,
+      "pirr_pct": 46.726563120007306,
+      "cfir": 0.10142929859412514
+    },
+    "stream_delta": {
+      "delta_vus_pr": -0.0009668544364891118,
+      "delta_auprc": -0.0019197338131695663,
+      "delta_pirr_pp": -0.952311737277654
+    }
+  }
+}
