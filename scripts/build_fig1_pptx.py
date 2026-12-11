@@ -227,7 +227,7 @@ def add_rounded_path(slide, pts, corner_r=0.14, color=C_INK, lw=1.65,
 def build_pptx():
     prs = Presentation()
     prs.slide_width = Inches(14.4)
-    prs.slide_height = Inches(6.2)
+    prs.slide_height = Inches(6.3)
     slide = prs.slides.add_slide(prs.slide_layouts[6])
 
     bg = slide.background
@@ -238,9 +238,9 @@ def build_pptx():
     # 1. GROUPING CONTAINERS (Pure flat pale gray, crisp 1.5 pt charcoal border)
     # -----------------------------------------------------------------------
     # Group 1: Spatial-Temporal Core (Left-Top)
-    add_box(slide, 2.35, 1.06, 3.45, 2.74, fill=C_GROUP, lw=1.45, radius=0.09)
+    add_box(slide, 2.35, 1.06, 3.75, 2.74, fill=C_GROUP, lw=1.45, radius=0.09)
     # Group 2: Episodic Memory Consensus (Left-Bottom)
-    add_box(slide, 2.35, 4.18, 4.30, 1.18, fill=C_GROUP, lw=1.45, radius=0.14)
+    add_box(slide, 2.35, 4.34, 4.30, 1.18, fill=C_GROUP, lw=1.45, radius=0.14)
     # Group 3: Conformal Gating (Center-Right Top)
     add_box(slide, 7.25, 1.20, 2.55, 2.40, fill=C_GROUP, lw=1.45, radius=0.10)
 
@@ -254,9 +254,9 @@ def build_pptx():
             text="Zero-Diagonal\nPeer Estimator", size=18.0, radius=0.16)
 
     # Group 2 blocks
-    add_box(slide, 2.55, 4.38, 1.75, 0.78, fill=C_LAVENDER,
+    add_box(slide, 2.55, 4.54, 1.75, 0.78, fill=C_LAVENDER,
             text="Read-Only\nBank", size=17.5, radius=0.16)
-    add_box(slide, 4.65, 4.38, 1.80, 0.78, fill=C_ROSE,
+    add_box(slide, 4.65, 4.54, 1.80, 0.78, fill=C_ROSE,
             text="Trimmed\nConsensus", size=17.5, radius=0.16)
 
     # Group 3 blocks
@@ -266,7 +266,7 @@ def build_pptx():
             text="Damped\nConformal Gate", size=17.5, radius=0.16)
 
     # Merge circle (Average)
-    mx, my, mr = 8.52, 4.77, 0.23
+    mx, my, mr = 8.52, 4.93, 0.23
     add_circle_node(slide, mx, my, mr, symbol="+", size=22.0, fill=C_WHITE, lw=1.6)
     add_text(slide, mx - 0.52, my + 0.28, 1.04, 0.30, "Average", size=15.0, color=C_MUTED)
 
@@ -279,21 +279,9 @@ def build_pptx():
     add_text(slide, 12.88, 2.64, 1.38, 0.90, "Repaired\nPacket", size=19.0)
 
     # -----------------------------------------------------------------------
-    # 3. CLEAN ORTHOGONAL DATAFLOW ARROWS (with crisp bridge gaps at 2 underpasses)
+    # 3. CLEAN ORTHOGONAL DATAFLOW ARROWS (only 2 clean bridged crossings total)
     # -----------------------------------------------------------------------
-    # Underpass 1 (drawn first): SSM -> Read-Only Bank (Query)
-    add_rounded_path(
-        slide,
-        [(2.58, 1.50), (2.06, 1.50), (2.06, 4.77), (2.52, 4.77)],
-        corner_r=0.13, arrow_end=True
-    )
-    add_text(slide, 1.24, 3.88, 0.76, 0.30, "Query", size=15.0, color=C_MUTED, align=PP_ALIGN.RIGHT)
-
-    # Bridge gaps where Observed Packet lines pass cleanly over the Query vertical line
-    add_bridge_gap(slide, 2.06, 1.80, w=0.14, h=0.14, fill=C_WHITE)
-    add_bridge_gap(slide, 2.06, 3.10, w=0.14, h=0.14, fill=C_WHITE)
-
-    # Input split at (1.76, 3.10)
+    # Input split at (1.76, 3.10) -- ZERO downward path from Observed Packet
     in_x, in_y = 1.76, 3.10
     add_arrow(slide, 1.48, in_y, in_x, in_y, arrow=False)
     add_dot(slide, in_x, in_y)
@@ -312,7 +300,7 @@ def build_pptx():
     # (c) Input -> Masked Selective SSM
     add_rounded_path(
         slide,
-        [(in_x, in_y), (in_x, 1.80), (2.55, 1.80)],
+        [(in_x, in_y), (in_x, 1.72), (2.55, 1.72)],
         corner_r=0.14, arrow_end=True
     )
 
@@ -322,43 +310,56 @@ def build_pptx():
     add_text(slide, 2.40, 2.25, 0.90, 0.30, "Forecast", size=14.0, color=C_MUTED, align=PP_ALIGN.RIGHT)
     add_text(slide, 4.20, 2.25, 0.88, 0.30, "Peer Fill", size=14.0, color=C_MUTED, align=PP_ALIGN.LEFT)
 
-    # (e) Cached State self-loop cleanly tucked at upper-right of SSM (well above outgoing arrow)
+    # (e) Cached previous-state self-loop at lower-right of SSM + Query tap to Read-Only Bank
+    #     Underpass 1 (drawn before Spatial View 2): Cached SSM state -> Read-Only Bank top
     add_rounded_path(
         slide,
-        [(4.94, 1.46), (5.44, 1.46), (5.44, 1.82), (4.97, 1.82)],
-        corner_r=0.10, arrow_end=True
+        [(4.94, 1.74), (5.40, 1.74), (5.40, 2.04), (4.97, 2.04)],
+        corner_r=0.09, arrow_end=True
     )
-    add_text(slide, 5.00, 1.12, 0.76, 0.30, "Cached", size=13.0, color=C_MUTED)
+    add_text(slide, 5.46, 1.73, 0.58, 0.30, "Cached", size=13.0, color=C_MUTED, align=PP_ALIGN.LEFT)
+
+    # Query branches directly off the Cached previous-state return line (strictly causal)
+    add_dot(slide, 5.24, 2.04)
+    add_rounded_path(
+        slide,
+        [(5.24, 2.04), (5.24, 3.99), (3.425, 3.99), (3.425, 4.51)],
+        corner_r=0.13, arrow_end=True
+    )
+    add_text(slide, 3.92, 4.01, 0.84, 0.28, "Query", size=15.0, color=C_MUTED, align=PP_ALIGN.CENTER)
+
+    # Clean Group-1-colored bridge gap where Spatial View 2 passes cleanly over Query
+    add_bridge_gap(slide, 5.24, 3.02, w=0.14, h=0.14, fill=C_GROUP)
 
     # (f) Read-Only Bank -> Trimmed Consensus
-    add_arrow(slide, 4.30, 4.77, 4.62, 4.77, arrow=True)
+    add_arrow(slide, 4.30, 4.93, 4.62, 4.93, arrow=True)
 
     # (g) Underpass 2 (drawn first): Peer Estimate -> Merge (+)
     add_rounded_path(
         slide,
-        [(6.08, 3.02), (6.08, 3.92), (8.52, 3.92), (8.52, my - mr - 0.03)],
+        [(6.28, 3.02), (6.28, 4.06), (8.52, 4.06), (8.52, my - mr - 0.03)],
         corner_r=0.14, arrow_end=True
     )
-    add_dot(slide, 6.08, 3.02)
+    add_dot(slide, 6.28, 3.02)
 
-    # Clean bridge gap where Consensus -> Scorer passes cleanly over Peer -> Merge
-    add_bridge_gap(slide, 6.92, 3.92, w=0.14, h=0.14, fill=C_WHITE)
+    # Clean white bridge gap where Consensus -> Scorer passes cleanly over Peer -> Merge
+    add_bridge_gap(slide, 6.94, 4.06, w=0.14, h=0.14, fill=C_WHITE)
 
     # (h) Three views converging cleanly into Three-View Scorer
-    #   View 1 (Temporal from SSM right edge -> top-left of Scorer)
+    #   View 1 (Temporal from SSM upper-right -> top-left of Scorer, cleanly above Cached loop)
     add_rounded_path(
         slide,
-        [(4.94, 1.98), (6.38, 1.98), (6.38, 2.84), (7.42, 2.84)],
+        [(4.94, 1.44), (6.58, 1.44), (6.58, 2.84), (7.42, 2.84)],
         corner_r=0.14, arrow_end=True
     )
     #   View 2 (Spatial from Peer right edge -> middle-left of Scorer)
     add_arrow(slide, 4.94, 3.02, 7.42, 3.02, arrow=True)
     #   View 3 (Episodic from Trimmed Consensus -> Merge & up into bottom-left of Scorer)
-    add_arrow(slide, 6.45, 4.77, mx - mr - 0.03, 4.77, arrow=True)
-    add_dot(slide, 6.92, 4.77)
+    add_arrow(slide, 6.45, 4.93, mx - mr - 0.03, 4.93, arrow=True)
+    add_dot(slide, 6.94, 4.93)
     add_rounded_path(
         slide,
-        [(6.92, 4.77), (6.92, 3.22), (7.42, 3.22)],
+        [(6.94, 4.93), (6.94, 3.22), (7.42, 3.22)],
         corner_r=0.12, arrow_end=True
     )
 
@@ -368,7 +369,7 @@ def build_pptx():
         [(mx + mr, my), (11.52, my), (11.52, 3.59)],
         corner_r=0.18, arrow_end=True
     )
-    add_text(slide, 9.75, 4.86, 1.72, 0.30, "Replace Flagged", size=15.5, color=C_INK)
+    add_text(slide, 9.75, 5.02, 1.72, 0.30, "Replace Flagged", size=15.5, color=C_INK)
 
     # (j) Three-View Scorer -> Damped Conformal Gate
     add_arrow(slide, 8.52, 2.64, 8.52, 2.23, arrow=True)
