@@ -716,6 +716,7 @@ def make_fig7_sensitivity_multichannel(master, v4, *, save=save_fig):
         ax.text(x_s[idx_k] + w / 2, pu - 4.5, f"{pu:.1f}%", ha="center", va="top", fontsize=7.5, fontweight="bold", color="#991B1B")
     ax.set_xticks(x_s)
     ax.set_xticklabels([k[0] for k in strata_keys], fontsize=8.0)
+    ax.set_xlim(-0.62, 2.55)
     ax.set_ylim(-80, 118)
     ax.set_title("(c) Coordinated Isolation (HAI-23.05)", fontweight="bold", fontsize=8.8, pad=5)
     ax.set_xlabel("Corrupted channels", fontsize=8.3)
